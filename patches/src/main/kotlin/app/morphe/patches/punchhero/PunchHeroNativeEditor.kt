@@ -18,33 +18,33 @@ internal object PunchHeroNativeEditor {
     )
 
     private val ZERO_COST_V1: List<Pair<Int, ByteArray>> = listOf(
-        0x00C45C1C to RET_ZERO, // ShopItemInfo.get_coin() -> 0
+        0x00C41C1C to RET_ZERO, // ShopItemInfo.get_coin() -> 0
     )
 
     private val ZERO_COST_V2: List<Pair<Int, ByteArray>> = listOf(
-        0x00C43DB8 to RET_ZERO, // ShopItemInfo.get_coin() -> 0
+        0x00C3FDB8 to RET_ZERO, // ShopItemInfo.get_coin() -> 0
     )
 
     private val UNLOCK_COSTUMES_V1: List<Pair<Int, ByteArray>> = listOf(
-        0x00C45C0C to RET_ZERO, // ShopItemInfo.get_hide() -> false
-        0x00C462C4 to RET_ONE,  // ShopItemInfo.get_purchased() -> true
-        0x00C40710 to RET_ONE,  // SetItemInfo.get_purchased() -> true
-        0x00C37BA8 to RET_ONE,  // SaveData.IsItemPurchased(int) -> true
+        0x00C41C0C to RET_ZERO, // ShopItemInfo.get_hide() -> false
+        0x00C422C4 to RET_ONE,  // ShopItemInfo.get_purchased() -> true
+        0x00C3C710 to RET_ONE,  // SetItemInfo.get_purchased() -> true
+        0x00C33BA8 to RET_ONE,  // SaveData.IsItemPurchased(int) -> true
     )
 
     private val UNLOCK_COSTUMES_V2: List<Pair<Int, ByteArray>> = listOf(
-        0x00C43DA8 to RET_ZERO, // ShopItemInfo.get_hide() -> false
-        0x00C44460 to RET_ONE,  // ShopItemInfo.get_purchased() -> true
-        0x00C3E8AC to RET_ONE,  // SetItemInfo.get_purchased() -> true
-        0x00C32D6C to RET_ONE,  // SaveData.IsItemPurchased(int) -> true
+        0x00C3FDA8 to RET_ZERO, // ShopItemInfo.get_hide() -> false
+        0x00C40460 to RET_ONE,  // ShopItemInfo.get_purchased() -> true
+        0x00C3A8AC to RET_ONE,  // SetItemInfo.get_purchased() -> true
+        0x00C31B90 to RET_ONE,  // SaveData.IsItemPurchased(int) -> true
     )
 
     private val UNLOCK_BOXERS_V1: List<Pair<Int, ByteArray>> = listOf(
-        0x00B590F4 to RET_ONE, // BoxerData.get_unlocked() -> true
+        0x00B550F4 to RET_ONE, // BoxerData.get_unlocked() -> true
     )
 
     private val UNLOCK_BOXERS_V2: List<Pair<Int, ByteArray>> = listOf(
-        0x00B590A4 to RET_ONE, // BoxerData.get_unlocked() -> true
+        0x00B550A4 to RET_ONE, // BoxerData.get_unlocked() -> true
     )
 
     fun zeroCostShop(bytes: ByteArray): ByteArray = when (bytes.size) {
