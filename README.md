@@ -70,7 +70,7 @@
 
 Click the button below, or manually add this repo URL to **Morphe Manager**: `https://github.com/REP-Julian/Morphe-Patches`
 
-<a href="https://github.com/REP-Julian/Morphe-Patches/releases/latest">
+<a href="https://morphe.software/add-source?github=REP-Julian/Morphe-Patches">
   <img src=".github/icons/add-to-morphe.svg" height="44" alt="+ Add to Morphe"/>
 </a>
 
