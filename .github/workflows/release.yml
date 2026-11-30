@@ -32,7 +32,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           chmod +x gradlew
-          ./gradlew :patches:build --no-daemon
+          ./gradlew :patches:buildAndroid --no-daemon
 
       - name: Release
         if: startsWith(github.ref, 'refs/tags/v')
