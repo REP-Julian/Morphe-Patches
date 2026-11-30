@@ -59,3 +59,18 @@ val punchHeroUnlockBoxers = rawResourcePatch(
         arm64.writeBytes(PunchHeroNativeEditor.unlockAllBoxers(arm64.readBytes()))
     }
 }
+
+@Suppress("unused")
+val punchHeroUnlock120Fps = rawResourcePatch(
+    name = "Punch Hero | Unlock 120 FPS",
+    description = "Calls Application.set_targetFrameRate(120) at GameManager.Start and locks targetFrameRate to 120 FPS.",
+    default = true,
+) {
+    compatibleWith(PUNCH_HERO_COMPATIBILITY)
+
+    execute {
+        val arm64 = get(PunchHeroNativeEditor.ARM64)
+        require(arm64.isFile) { "Missing ${PunchHeroNativeEditor.ARM64}" }
+        arm64.writeBytes(PunchHeroNativeEditor.unlock120Fps(arm64.readBytes()))
+    }
+}

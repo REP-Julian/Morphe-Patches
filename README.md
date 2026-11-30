@@ -2,8 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0c14,50:00f0ff,100:ff007f&height=190&section=header&text=REP-JULIAN%20MORPHE%20PATCHES&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Last%20Extract%20%E2%80%A2%20Punch%20Hero%20%E2%80%A2%20XP%20Hero&descAlignY=60&descSize=16" width="100%" alt="REP-Julian Morphe Patches Banner" />
 
-[![Release](https://img.shields.io/badge/Release-v1.1.0-00F0FF?style=for-the-badge&logo=github&logoColor=0b0c14&labelColor=0b0c14)](https://github.com/REP-Julian/Morphe-Patches/releases/tag/v1.1.0)
-[![Patches](https://img.shields.io/badge/Patches-22-FF007F?style=for-the-badge&logo=android&logoColor=white&labelColor=0b0c14)](#-patches-list)
+[![Release](https://img.shields.io/badge/Release-v1.2.0-00F0FF?style=for-the-badge&logo=github&logoColor=0b0c14&labelColor=0b0c14)](https://github.com/REP-Julian/Morphe-Patches/releases/tag/v1.2.0)
+[![Patches](https://img.shields.io/badge/Patches-23-FF007F?style=for-the-badge&logo=android&logoColor=white&labelColor=0b0c14)](#-patches-list)
 [![Arch](https://img.shields.io/badge/ABI-arm64--v8a-7B2CBF?style=for-the-badge&logo=arm&logoColor=white&labelColor=0b0c14)](#-build-from-source)
 [![License](https://img.shields.io/badge/License-GPLv3-00FF9F?style=for-the-badge&logo=gnu&logoColor=0b0c14&labelColor=0b0c14)](./LICENSE)
 
@@ -42,10 +42,11 @@ Add this repository directly inside **Morphe Manager**:
 ---
 
 ### 🥊 Punch Hero (`com.gamevil.punchhero.glo`)
-![Target](https://img.shields.io/badge/Target-v1.3.8%20(arm64--v8a)-99CC00?style=flat-square&labelColor=0b0c14) ![Count](https://img.shields.io/badge/Patches-3-FF007F?style=flat-square&labelColor=0b0c14)
+![Target](https://img.shields.io/badge/Target-v1.3.8%20(arm64--v8a)-99CC00?style=flat-square&labelColor=0b0c14) ![Count](https://img.shields.io/badge/Patches-4-FF007F?style=flat-square&labelColor=0b0c14)
 
 | Icon | Patch | Default | Description |
 | :---: | :--- | :---: | :--- |
+| 🖥️ | **Punch Hero \| Unlock 120 FPS** | `🟢 ON` | Calls `Application.set_targetFrameRate(120)` at `GameManager.Start` and locks `targetFrameRate` to 120 FPS. |
 | 🥊 | **Punch Hero \| Unlock All Arcade Boxers** | `⚪ OFF` | Unlocks all Arcade Mode opponents immediately. |
 | 👕 | **Punch Hero \| Unlock All Costumes & Sets** | `🟢 ON` | Unlocks all hidden, event-league, and regular costumes and sets. |
 | 🛒 | **Punch Hero \| Zero Cost Shop & Upgrades** | `🟢 ON` | Forces all `ShopItemInfo` coin and star prices to `0`. |
