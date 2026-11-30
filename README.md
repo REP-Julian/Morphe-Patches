@@ -6,7 +6,7 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/REP-Julian/Morphe-Patches?style=for-the-badge&label=RELEASE&logo=github&labelColor=0f172a&color=38bdf8)](https://github.com/REP-Julian/Morphe-Patches/releases/latest)
 [![Build Status](https://img.shields.io/github/actions/workflow/status/REP-Julian/Morphe-Patches/release.yml?style=for-the-badge&label=BUILD&logo=githubactions&labelColor=0f172a&color=22c55e)](https://github.com/REP-Julian/Morphe-Patches/actions)
-[![License](https://img.shields.io/badge/LICENSE-GPLv3-c084fc?style=for-the-badge&labelColor=0f172a)](https://www.gnu.org/licenses/gpl-3.0)
+[![License](https://img.shields.io/badge/LICENSE-GPLv3-c084fc?style=for-the-badge&labelColor=0f172a)](LICENSE)
 
 </div>
 
@@ -111,7 +111,7 @@ Everything in this repository is shared strictly for **personal experimentation 
 
 ## <img src=".github/icons/license-icon.svg" width="28" align="absmiddle" alt=""/> License
 
-All original patch code and build tooling in `REP-Julian/Morphe-Patches` is released under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0). In compliance with Morphe's upstream GPLv3 Section 7 terms:
+All original patch code and build tooling in `REP-Julian/Morphe-Patches` is released under the [GNU General Public License v3.0](LICENSE). In compliance with Morphe's upstream GPLv3 Section 7 terms:
 
 - **Preserved notices (Section 7b):** Existing copyright headers, license texts, and legal disclaimers remain intact across all files.
 - **Distinct identity (Sections 7c & 7e):** This is an independent third-party patch bundle built *to run with* Morphe; it does not claim Morphe's official name, branding, or endorsement.
