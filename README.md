@@ -2,184 +2,203 @@
 
 <img src=".github/banner.svg" alt="REP-Julian Morphe Patches" width="100%"/>
 
-<br/>
+<br/><br/>
 
-![Version](https://img.shields.io/badge/version-1.2.1-00FFFF?style=for-the-badge&labelColor=0a0a1a&color=00FFFF)
-![Games](https://img.shields.io/badge/games-3-FF10F0?style=for-the-badge&labelColor=0a0a1a&color=FF10F0)
-![Architecture](https://img.shields.io/badge/arch-ARM64-39FF14?style=for-the-badge&labelColor=0a0a1a&color=39FF14)
-![License](https://img.shields.io/badge/license-GPLv3-FFD700?style=for-the-badge&labelColor=0a0a1a&color=FFD700)
-
-[![Latest Release](https://img.shields.io/github/v/release/REP-Julian/Morphe-Patches?style=for-the-badge&label=DOWNLOAD&logo=github&labelColor=0a0a1a&color=00FFFF)](https://github.com/REP-Julian/Morphe-Patches/releases/latest)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/REP-Julian/Morphe-Patches/release.yml?style=for-the-badge&label=BUILD&labelColor=0a0a1a&color=39FF14)](https://github.com/REP-Julian/Morphe-Patches/actions)
-
-<br/>
-
-> **`// Single repository. All patches. Auto-updated.`**
->
-> *Previously spread across `Last-Extracted` and `lopikss-patches` — everything consolidated here.*
+[![Latest Release](https://img.shields.io/github/v/release/REP-Julian/Morphe-Patches?style=for-the-badge&label=DOWNLOAD&logo=github&labelColor=0f172a&color=38bdf8)](https://github.com/REP-Julian/Morphe-Patches/releases/latest)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/REP-Julian/Morphe-Patches/release.yml?style=for-the-badge&label=BUILD&logo=githubactions&labelColor=0f172a&color=22c55e)](https://github.com/REP-Julian/Morphe-Patches/actions)
+[![License](https://img.shields.io/badge/LICENSE-GPLv3-c084fc?style=for-the-badge&labelColor=0f172a)](LICENSE)
 
 </div>
 
----
-
-## `> GETTING STARTED`
-
-```
-1. Download the latest .mpp from Releases
-2. Open Morphe Desktop
-3. Load the .mpp file
-4. Select your APK and apply patches
-```
-
-[![⬇ Download patches-1.2.1.mpp](https://img.shields.io/badge/⬇_DOWNLOAD-patches--1.2.1.mpp-00FFFF?style=for-the-badge&labelColor=0a0a1a)](https://github.com/REP-Julian/Morphe-Patches/releases/latest)
-
-> Morphe Desktop **auto-updates** patches from this repo — no manual download needed after first setup.
-
----
-
-## `> PATCHED GAMES`
-
 <br/>
+
+<img src=".github/divider.svg" width="100%" alt=""/>
+
+## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Patches list
+
+> [v1.2.1](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **22 patches** · [Full details](#patch-catalog)
+
+### Featured apps
 
 <div align="center">
 
-### ◈ &nbsp;PUNCH HERO&nbsp; ◈
+<table>
+  <tr>
+    <td align="center" width="180">
+      <a href="#last-extract">
+        <img src=".github/icons/last-extract.svg" width="76" height="76" alt="Last Extract"/>
+      </a>
+      <br/>
+      <a href="#last-extract"><b>Last Extract</b></a>
+      <br/>
+      <sub><code>v0.0.45</code> · XAPK</sub>
+      <br/>
+      <sub>4 patches</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="#punch-hero">
+        <img src=".github/icons/punch-hero.svg" width="76" height="76" alt="Punch Hero"/>
+      </a>
+      <br/>
+      <a href="#punch-hero"><b>Punch Hero</b></a>
+      <br/>
+      <sub><code>v1.3.8</code> · APK</sub>
+      <br/>
+      <sub>3 patches</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="#xp-hero">
+        <img src=".github/icons/xp-hero.svg" width="76" height="76" alt="XP Hero"/>
+      </a>
+      <br/>
+      <a href="#xp-hero"><b>XP Hero</b></a>
+      <br/>
+      <sub><code>v26.2 – v27.2</code> · XAPK</sub>
+      <br/>
+      <sub>15 patches</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
-```
-Package  : com.gamevil.punchhero.glo
-Version  : 1.3.8
-APK Type : APK  (ARM64)
-Platform : Google Play
-```
+<br/>
+
+<img src=".github/divider.svg" width="100%" alt=""/>
+
+## Quick Start
+
+### Morphe Manager (Android)
+
+1. Open **Morphe Manager** and go to **Sources** -> **+**
+2. Add this repository:
+   ```text
+   https://github.com/REP-Julian/Morphe-Patches
+   ```
+3. Select your target APK/XAPK and apply patches. Updates arrive automatically via `patches-bundle.json`.
+
+### Morphe Desktop
+
+1. Download `patches-1.2.1.mpp` from [Releases](https://github.com/REP-Julian/Morphe-Patches/releases/latest).
+2. Load the `.mpp` bundle in **Morphe Desktop**, pick your APK/XAPK, and patch.
+
+<br/>
+
+<img src=".github/divider.svg" width="100%" alt=""/>
+
+<a id="patch-catalog"></a>
+
+## Patch Catalog
+
+<a id="last-extract"></a>
+
+### <img src=".github/icons/last-extract.svg" width="32" align="absmiddle" alt=""/> Last Extract
+
+> **Package:** `com.xiaomo.lastextract` · **Target:** `0.0.45` · **Type:** `XAPK (ARM64)` · **4 patches**
+
+<details open>
+<summary><b>View patches (4)</b></summary>
+
+<br/>
 
 | Patch | Description | Default |
-|:---|:---|:---:|
-| 🟦 **Unlock All Costumes & Sets** | Unlocks every fighter costume and costume set | ✅ ON |
-| 🟦 **Zero Cost Shop & Upgrades** | All shop items and upgrades are free | ✅ ON |
-| 🟪 **Unlock All Arcade Boxers** | Unlocks all arcade mode boxers | ⬜ OFF |
-
-> **`[FIX]`** Removed 120 FPS patch — it targeted the wrong offset in V2 `libil2cpp.so`, causing a null-pointer SIGSEGV on startup.
-
-<br/>
-
----
-
-<div align="center">
-
-### ◈ &nbsp;LAST EXTRACT&nbsp; ◈
-
-</div>
-
-```
-Package  : com.xiaomo.lastextract
-Version  : 0.0.45
-APK Type : XAPK  (ARM64)
-Platform : Google Play
-```
-
-| Patch | Description | Default |
-|:---|:---|:---:|
-| 🟦 **Zero Cost Shop, Upgrades, Blueprints & Skins** | Chip Chests, Gold, Stamina, Slots, Armor, Blueprints & Skins — all free | ✅ ON |
-| 🟦 **Fix Return-to-Base & Sweep Crash** | Prevents SIGSEGV null-ptr in ActivityManager on base-return or chapter sweep | ✅ ON |
-| 🟦 **Unlock 120 FPS** | Forces `Application.set_targetFrameRate` to 120 FPS | ✅ ON |
-| 🟪 **No-Ads Premium & 8× EXP Boost** | Enables `IsNoAdsPremium` and multiplies EXP earned by 8× | ⬜ OFF |
-
-<br/>
-
----
-
-<div align="center">
-
-### ◈ &nbsp;XP HERO&nbsp; ◈
-
-</div>
-
-```
-Package  : io.supercent.weaponrpg
-Versions : 26.2.0 / 27.0.0 / 27.2.0  (experimental)
-APK Type : XAPK  (ARM64)
-Platform : Google Play
-```
-
-| Patch | Description | Default |
-|:---|:---|:---:|
-| 🟦 **Hero Unlock & Upgrade** | Unlocks heroes and reduces upgrade costs | ✅ ON |
-| 🟦 **Trait Roll Picker** | Customise trait rolls | ✅ ON |
-| 🟦 **EXP Multiplier** | Multiply EXP earned | ✅ ON |
-| 🟦 **Party Skill Enhancements** | Enhance party skills | ✅ ON |
-| 🟦 **Modular Shop** | Modular shop patches (v1.3.0+) | ✅ ON |
-| 🟦 **Rune & Trait** | Rune and trait patches (v1.3.2+) | ✅ ON |
-| 🟦 **Ticket Cost** | Reduce ticket costs | ✅ ON |
-| 🟦 **Tomb Rune Drops** | Increase rune drops in Heroes' Tomb | ✅ ON |
-| 🟪 **Free Tickets & Return** | Free daily ticket refills for PvP / Boss Raid / Tomb / Tower + instant Return | ⬜ OFF |
-
-<br/>
-
----
-
-## `> BUILD FROM SOURCE`
-
-<details>
-<summary><b>🔧 Click to expand build instructions</b></summary>
-
-<br/>
-
-**Requirements:** Java 21 · Git · `GITHUB_ACTOR` + `GITHUB_TOKEN` env vars (for Morphe patcher dependency)
-
-```bash
-# Clone
-git clone https://github.com/REP-Julian/Morphe-Patches.git
-cd Morphe-Patches
-
-# Build
-export GITHUB_ACTOR=your_username
-export GITHUB_TOKEN=your_pat
-./gradlew :patches:build
-
-# Output
-# patches/build/libs/patches-*.mpp
-```
-
-> The `.mpp` output is the patch bundle — load it directly in Morphe Desktop.
+| :--- | :--- | :---: |
+| **Fix Return-to-Base & Sweep Crash** | Prevents null-pointer `SIGSEGV` in `ActivityManager.OnBattleGiveUp` when returning to base or sweeping chapters. | `ON` |
+| **Unlock 120 FPS** | Forces `UnityEngine.Application.set_targetFrameRate` to 120 FPS. | `ON` |
+| **Zero Cost Shop, Upgrades, Blueprints & Skins** | Makes Chip Chests, Gold, Stamina, Chip Slots/Recast, Armor/Part upgrades, Weapon Blueprints, and Skins free without breaking in-match money. | `ON` |
+| **No-Ads Premium & 8x EXP Boost** | Enables `IsNoAdsPremium` and multiplies Player EXP gained via `MoneyManager.AddMoney` by 8x. | `OFF` |
 
 </details>
 
----
+<br/>
 
-## `> AUTO-UPDATE`
+<a id="punch-hero"></a>
 
-Morphe Desktop reads from `patches-bundle.json` in this repo:
+### <img src=".github/icons/punch-hero.svg" width="32" align="absmiddle" alt=""/> Punch Hero
 
-```json
-{
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.2.1/patches-1.2.1.mpp",
-  "version": "1.2.1"
-}
-```
+> **Package:** `com.gamevil.punchhero.glo` · **Target:** `1.3.8` · **Type:** `APK (ARM64)` · **3 patches**
 
-Whenever a new version is released here, Morphe Desktop will automatically prompt to update.
-
----
-
-## `> CHANGELOG`
-
-See [`CHANGELOG.md`](CHANGELOG.md) or the [Releases page](https://github.com/REP-Julian/Morphe-Patches/releases).
-
----
-
-<div align="center">
-
-**`// PREVIOUSLY AT`**
-
-[`REP-Julian/Last-Extracted`](https://github.com/REP-Julian/Last-Extracted) &nbsp;·&nbsp; [`REP-Julian/lopikss-patches`](https://github.com/REP-Julian/lopikss-patches)
-
-*Those repos now redirect here.*
+<details open>
+<summary><b>View patches (3)</b></summary>
 
 <br/>
 
-![GPLv3](https://img.shields.io/badge/license-GPLv3-FFD700?style=flat-square&labelColor=0a0a1a)
-&nbsp;©&nbsp;REP-Julian
+| Patch | Description | Default |
+| :--- | :--- | :---: |
+| **Unlock All Costumes & Sets** | Unlocks all shop costumes and costume sets. | `ON` |
+| **Zero Cost Shop & Upgrades** | Makes shop items, training, and skill upgrades free (`0` cost) in `Punch Hero`. | `ON` |
+| **Unlock All Arcade Boxers** | Unlocks all Arcade opponents for selection. | `OFF` |
+
+</details>
+
+<br/>
+
+<a id="xp-hero"></a>
+
+### <img src=".github/icons/xp-hero.svg" width="32" align="absmiddle" alt=""/> XP Hero
+
+> **Package:** `io.supercent.weaponrpg` · **Targets:** `26.2.0` · `27.0.0` · `27.2.0` · **Type:** `XAPK (ARM64)` · **15 patches**
+
+<details open>
+<summary><b>View patches (15)</b></summary>
+
+<br/>
+
+| Patch | Description | Targets | Default |
+| :--- | :--- | :--- | :---: |
+| **Choose S-Ticket Trait** | Pick a specific S-Ticket trait when rolling traits (`Options`). | `27.0.0`, `27.2.0` | `OFF` |
+| **Free Hero Evolve** | Makes hero evolution free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Free Hero Level Up** | Makes hero level-ups free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Free Hero Upgrade (0 Shards)** | Makes hero upgrades cost 0 shards. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Free Party Skill Enhancements** | Makes party skill enhancements free. | `27.0.0`, `27.2.0` | `OFF` |
+| **Free Rune Upgrades** | Makes rune upgrades free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Free S-Ticket Rolls** | Makes S-Ticket rolls free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Free Shops** | Makes in-game shop purchases free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Free Tickets & Return** | Free daily ticket refills (PvP / Boss Raid / Tomb / Tower) and instant Return. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Free Trait Presets** | Unlocks and applies trait presets for free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Free Trait Rerolls** | Makes trait rerolls free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Hero Upgrade (1 Shard - Fallback)** | Fallback mode setting hero upgrades to 1 shard. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+| **Highest-Rarity Tomb Runes** | Forces highest-rarity rune drops in Heroes' Tomb. | `27.0.0`, `27.2.0` | `OFF` |
+| **Massive EXP Multiplier** | Multiplies EXP gained (`Options`). | `27.0.0`, `27.2.0` | `OFF` |
+| **Unlock All Heroes (FREE)** | Unlocks all heroes for free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+
+</details>
+
+<br/>
+
+<img src=".github/divider.svg" width="100%" alt=""/>
+
+## Build from Source
+
+<details>
+<summary><b>Requirements &amp; Gradle build steps</b></summary>
+
+<br/>
+
+**Requirements:** Java 21 · Android SDK (`ANDROID_HOME`) · Git · `GITHUB_ACTOR` &amp; `GITHUB_TOKEN` (for Morphe packages)
+
+```bash
+git clone https://github.com/REP-Julian/Morphe-Patches.git
+cd Morphe-Patches
+
+export GITHUB_ACTOR=your_username
+export GITHUB_TOKEN=your_pat
+./gradlew :patches:buildAndroid --no-daemon
+
+# Output (includes classes.dex for Morphe Manager)
+# patches/build/libs/patches-*.mpp
+```
+
+</details>
+
+<br/>
+
+<div align="center">
+
+<sub>Consolidated from <a href="https://github.com/REP-Julian/Last-Extracted">Last-Extracted</a> and <a href="https://github.com/REP-Julian/lopikss-patches">lopikss-patches</a> · See <a href="CHANGELOG.md">CHANGELOG.md</a></sub>
+
+<br/><br/>
+
+<img src=".github/footer.svg" width="100%" alt="Built for Morphe"/>
 
 </div>

@@ -1,0 +1,40 @@
+<svg width="76" height="76" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="xh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1038"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="xh-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="xh-crystal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <clipPath id="xh-clip">
+      <rect x="4" y="4" width="68" height="68" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="4" y="4" width="68" height="68" rx="16" fill="url(#xh-bg)" stroke="url(#xh-stroke)" stroke-width="1.6"/>
+  <g clip-path="url(#xh-clip)">
+    <!-- Arcane crystal -->
+    <polygon points="38,16 51,38 38,60 25,38" fill="url(#xh-crystal)" opacity="0.9">
+      <animate attributeName="opacity" values="0.82;1;0.82" dur="2.6s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="38,16 51,38 38,38" fill="#f5d0fe" opacity="0.4"/>
+    <!-- Floating sparkles -->
+    <circle cx="21" cy="25" r="2" fill="#fbbf24">
+      <animate attributeName="cy" values="28;20;28" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="55" cy="50" r="1.8" fill="#e879f9">
+      <animate attributeName="cy" values="52;44;52" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <!-- Corner badge -->
+  <rect x="44" y="2" width="30" height="14" rx="5" fill="#4c1d95" stroke="#c084fc" stroke-width="1"/>
+  <text x="59" y="12" text-anchor="middle" font-family="ui-monospace, monospace" font-size="7.5" font-weight="700" fill="#e9d5ff">XAPK</text>
+</svg>

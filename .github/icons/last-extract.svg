@@ -1,0 +1,42 @@
+<svg width="76" height="76" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="le-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#052e2b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="le-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="le-shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="le-clip">
+      <rect x="4" y="4" width="68" height="68" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="4" y="4" width="68" height="68" rx="16" fill="url(#le-bg)" stroke="url(#le-stroke)" stroke-width="1.6"/>
+  <g clip-path="url(#le-clip)">
+    <!-- Pulsing radar ring -->
+    <circle cx="38" cy="38" r="14" fill="none" stroke="#34d399" stroke-width="1.5" opacity="0.6">
+      <animate attributeName="r" values="10;28;10" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0;0.7" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Tactical crosshair -->
+    <circle cx="38" cy="38" r="15" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+    <path d="M38 17v8M38 51v8M17 38h8M51 38h8" stroke="#34d399" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="38" cy="38" r="4.5" fill="#34d399">
+      <animate attributeName="r" values="3.8;5.2;3.8" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Shimmer sweep -->
+    <rect x="-50" y="4" width="28" height="68" fill="url(#le-shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-50;110" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- Corner badge -->
+  <rect x="44" y="2" width="30" height="14" rx="5" fill="#065f46" stroke="#34d399" stroke-width="1"/>
+  <text x="59" y="12" text-anchor="middle" font-family="ui-monospace, monospace" font-size="7.5" font-weight="700" fill="#a7f3d0">XAPK</text>
+</svg>

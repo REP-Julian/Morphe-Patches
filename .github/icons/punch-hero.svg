@@ -1,0 +1,35 @@
+<svg width="76" height="76" viewBox="0 0 76 76" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ph-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0712"/>
+      <stop offset="100%" stop-color="#171124"/>
+    </linearGradient>
+    <linearGradient id="ph-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="ph-bolt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <clipPath id="ph-clip">
+      <rect x="4" y="4" width="68" height="68" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="4" y="4" width="68" height="68" rx="16" fill="url(#ph-bg)" stroke="url(#ph-stroke)" stroke-width="1.6"/>
+  <g clip-path="url(#ph-clip)">
+    <!-- Impact ring -->
+    <circle cx="38" cy="38" r="18" fill="none" stroke="#fb7185" stroke-width="1.5" opacity="0.5">
+      <animate attributeName="r" values="12;27;12" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0;0.75" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Power crest / lightning strike -->
+    <polygon points="41,17 26,40 37,40 34,59 50,35 39,35" fill="url(#ph-bolt)">
+      <animateTransform attributeName="transform" type="scale" values="1;1.06;1" additive="sum" dur="1.8s" repeatCount="indefinite" pivot="38 38"/>
+    </polygon>
+  </g>
+  <!-- Corner badge -->
+  <rect x="48" y="2" width="26" height="14" rx="5" fill="#881337" stroke="#fb7185" stroke-width="1"/>
+  <text x="61" y="12" text-anchor="middle" font-family="ui-monospace, monospace" font-size="7.5" font-weight="700" fill="#fecdd3">APK</text>
+</svg>
