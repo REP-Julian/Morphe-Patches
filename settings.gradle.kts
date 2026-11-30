@@ -1,4 +1,4 @@
-rootProject.name = "Last-Extracted"
+rootProject.name = "Morphe-Patches"
 
 pluginManagement {
     repositories {
