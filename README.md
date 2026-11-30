@@ -96,14 +96,14 @@ The build writes the Android-ready bundle (with `classes.dex`) to `patches/build
 
 ## <img src=".github/icons/disclaimer-icon.svg" width="28" align="absmiddle" alt=""/> Disclaimer
 
-These patches are provided as is, without warranty of any kind, for **educational and personal use only**.
+Everything in this repository is shared strictly for **personal experimentation and educational study**, with no warranties of any kind.
 
-- **Use them only on apps you legally own.** They are for studying, accessibility tweaks, and personal customization of software you already own or that is free. They are not a piracy tool: do not redistribute patched copies of anyone's apps.
-- **No apps are distributed here.** This repository holds patch source code and build scripts only. It hosts no APKs or XAPKs.
-- **Non-commercial project.** There are no paid tiers, no ads, and nothing for sale. Do not sell these patches or patched apps, and be wary of anyone who does.
-- **Use at your own risk.** Modifying apps can violate their terms of service and may lead to account restrictions, bans, data loss, or apps that no longer work. The authors accept no liability for any consequence of using these patches.
-- **No affiliation.** This project is not affiliated with, endorsed by, or connected to Google, Morphe, ReVanced, or any app developer. All trademarks belong to their respective owners.
-- **Takedown requests.** If you are a rights holder and believe something here infringes your rights, open an issue naming the exact file or patch and describing the concern. It will be reviewed promptly and in good faith.
+- **Personal & lawful use only.** Apply these patches solely to software you already own, hold a valid license for, or that is freely distributed. Never use this project to bypass paid licenses, unlock commercial subscriptions, or share modified binaries.
+- **Source code only — zero APKs.** This repository hosts Kotlin patch definitions, build scripts, and metadata exclusively. No original or patched `.apk` / `.xapk` files are stored or served here.
+- **Strictly non-commercial.** All patches here are free and open. There are no paid features, private tiers, or donations required — avoid any third party attempting to sell this bundle.
+- **Proceed at your own discretion.** Patching third-party applications can break functionality, void support, or violate a publisher's terms of service, potentially resulting in account suspension or lost progress. You assume full responsibility for any outcome.
+- **Independent project.** `REP-Julian/Morphe-Patches` is a community effort and has no official link, partnership, or endorsement from Morphe, ReVanced, Google, or any game publisher. All product names and trademarks remain the property of their respective owners.
+- **Copyright & takedown notices.** If you represent a rights holder and believe a file or patch here raises a legal concern, please open an issue specifying the exact path and details so it can be addressed promptly.
 
 <br/>
 
@@ -111,12 +111,12 @@ These patches are provided as is, without warranty of any kind, for **educationa
 
 ## <img src=".github/icons/license-icon.svg" width="28" align="absmiddle" alt=""/> License
 
-REP-Julian's patches are licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0), with additional conditions under GPLv3 Section 7 inherited from Morphe:
+All original patch code and build tooling in `REP-Julian/Morphe-Patches` is released under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0). In compliance with Morphe's upstream GPLv3 Section 7 terms:
 
-- **Attribution (7b):** all original notices and disclaimers are preserved.
-- **Name & branding (7c & 7e):** the `"Morphe"` name, logos, and trademarks are not used to brand this project, which is a third-party bundle *for use with* Morphe.
+- **Preserved notices (Section 7b):** Existing copyright headers, license texts, and legal disclaimers remain intact across all files.
+- **Distinct identity (Sections 7c & 7e):** This is an independent third-party patch bundle built *to run with* Morphe; it does not claim Morphe's official name, branding, or endorsement.
 
-Consolidated from [Last-Extracted](https://github.com/REP-Julian/Last-Extracted) and [lopikss-patches](https://github.com/REP-Julian/lopikss-patches). Based on prior work by [ReVanced](https://github.com/ReVanced). Changes and their dates are recorded in the Git history.
+This repository unifies earlier work from [Last-Extracted](https://github.com/REP-Julian/Last-Extracted) and [lopikss-patches](https://github.com/REP-Julian/lopikss-patches), standing on the open-source foundation of [ReVanced](https://github.com/ReVanced) and [Morphe](https://morphe.software). Full authorship and timestamps are preserved in the Git commit log.
 
 <br/>
 
