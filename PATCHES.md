@@ -8,7 +8,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Full Patch Catalog
 
-> [v1.3.0](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **25 patches** · [Back to README](README.md)
+> [v1.3.2](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **26 patches** · [Back to README](README.md)
 
 <br/>
 
@@ -79,13 +79,14 @@
 
 ### <img src=".github/icons/undead-slayer.svg" width="32" align="absmiddle" alt=""/> Undead Slayer
 
-> **Package:** `com.nhncorp.skundeadgr` · **Target:** `2.0.0` (Unity 6 ARM64 port) · **Type:** `APK (ARM64)` · **3 patches** · [Download APK](https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.3.0/UndeadSlayer-arm64.apk)
+> **Package:** `com.nhncorp.skundeadgr` · **Target:** `2.0.0` (Unity 6 ARM64 port) · **Type:** `APK (ARM64)` · **4 patches** · [Download APK](https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.3.2/UndeadSlayer-arm64.apk)
 
 | Patch | Description | Default |
 | :--- | :--- | :---: |
 | **Free Shop ($0 Jade Packs)** | Sets all real-money Jade bundle prices in `UI_cashshop` to `0` and grants Jade via `Test_CashBuy` without faking currency balances. | `ON` |
 | **Max +4 Forge Upgrade & Free Gems** | Sets Forge hammer gauge to max (`208f` / `+4`) on first hit and allows upgrading without consuming gems. | `ON` |
 | **10x EXP Boost** | Multiplies combat EXP gained via `Cha_Control.GainExp` by `10x`. | `ON` |
+| **Always 6-Star Hero Search** | Forces `UI_map.GetGeneral` to always summon a 6-star hero (`g_grade = 5`, Lv `120` cap) on both Gold and Jade searches. | `ON` |
 
 <br/>
 

@@ -12,18 +12,18 @@ internal object UndeadSlayerNativeEditor {
     private val ARM64_NOP = byteArrayOf(0x1F, 0x20, 0x03, 0xD5.toByte())
     private val ARM64_RET = byteArrayOf(0xC0.toByte(), 0x03, 0x5F, 0xD6.toByte())
 
-    // Crypto.IllegalUser(): VA 0xB39F2C -> file offset 0xB35F2C (replaced by RET + code caves)
-    private const val CAVE_ENTRY_OFF = 0xB39F2C - VA_TO_FILE_DELTA
+    // Crypto.IllegalUser(): VA 0xB39F8C -> file offset 0xB35F8C (replaced by RET + code caves)
+    private const val CAVE_ENTRY_OFF = 0xB39F8C - VA_TO_FILE_DELTA
     private val CAVE_ENTRY_ORIG = byteArrayOf(
         0xFE.toByte(), 0x0F, 0x1E, 0xF8.toByte(), // STR X30, [SP, #-0x20]!
     )
 
-    // UI_cashshop.Start(): VA 0xADFD3C -> zero cost_jade[0..5] via cave at 0xB39F94
-    private const val CASHSHOP_START_OFF = 0xADFD3C - VA_TO_FILE_DELTA
+    // UI_cashshop.Start(): VA 0xADFD74 -> zero cost_jade[0..5] via cave at 0xB39F9C
+    private const val CASHSHOP_START_OFF = 0xADFD74 - VA_TO_FILE_DELTA
     private val CASHSHOP_START_ORIG = byteArrayOf(0xA0.toByte(), 0x02, 0x40, 0xF9.toByte()) // LDR X0, [X21]
-    private val CASHSHOP_START_HOOK = byteArrayOf(0x96.toByte(), 0x68, 0x01, 0x14)          // B 0xB39F94
+    private val CASHSHOP_START_HOOK = byteArrayOf(0x8A.toByte(), 0x68, 0x01, 0x14)          // B 0xB39F9C
 
-    private const val CASHSHOP_CAVE_OFF = 0xB39F94 - VA_TO_FILE_DELTA
+    private const val CASHSHOP_CAVE_OFF = 0xB39F9C - VA_TO_FILE_DELTA
     private val CASHSHOP_CAVE = byteArrayOf(
         0x68, 0xD2.toByte(), 0x40, 0xF9.toByte(), // LDR X8, [X19, #0x1A0] (cost_jade)
         0x88.toByte(), 0x00, 0x00, 0xB4.toByte(), // CBZ X8, skip_zero
@@ -31,16 +31,16 @@ internal object UndeadSlayerNativeEditor {
         0x1F, 0x15, 0x00, 0xF9.toByte(),          // STR XZR, [X8, #0x28] (cost_jade[2..3] = 0)
         0x1F, 0x19, 0x00, 0xF9.toByte(),          // STR XZR, [X8, #0x30] (cost_jade[4..5] = 0)
         0xA0.toByte(), 0x02, 0x40, 0xF9.toByte(), // LDR X0, [X21]
-        0x65, 0x97.toByte(), 0xFE.toByte(), 0x17, // B 0xADFD40
+        0x71, 0x97.toByte(), 0xFE.toByte(), 0x17, // B 0xADFD78
     )
 
     // UI_cashshop.OnGUI() confirm == 1: replace HSPPayment.Purchase(...) with Test_CashBuy()
-    private const val CASHSHOP_PURCHASE_OFF = 0xAE4F7C - VA_TO_FILE_DELTA
+    private const val CASHSHOP_PURCHASE_OFF = 0xAE4FB4 - VA_TO_FILE_DELTA
     private val CASHSHOP_PURCHASE_ORIG = byteArrayOf(
         0xE0.toByte(), 0x03, 0x14, 0xAA.toByte(), // MOV X0, X20
         0xE1.toByte(), 0x03, 0x15, 0xAA.toByte(), // MOV X1, X21
         0xE2.toByte(), 0x03, 0x1F, 0xAA.toByte(), // MOV X2, XZR
-        0x1F, 0x9C.toByte(), 0xFC.toByte(), 0x97.toByte(), // BL HSPPayment.Purchase
+        0x11, 0x9C.toByte(), 0xFC.toByte(), 0x97.toByte(), // BL HSPPayment.Purchase
     )
     private val CASHSHOP_PURCHASE_FREE = byteArrayOf(
         0xE0.toByte(), 0x03, 0x13, 0xAA.toByte(), // MOV X0, X19 (this)
@@ -49,34 +49,45 @@ internal object UndeadSlayerNativeEditor {
         0x08, 0xEC.toByte(), 0xFF.toByte(), 0x97.toByte(), // BL UI_cashshop.Test_CashBuy
     )
 
-    // UI_forge.Impact(): VA 0xAE86EC -> file offset 0xAE46EC (store s1 = 208.0f directly into targetgaugeX)
-    private const val FORGE_IMPACT_OFF = 0xAE86EC - VA_TO_FILE_DELTA
+    // UI_forge.Impact(): VA 0xAE8724 -> store s1 = 208.0f directly into targetgaugeX
+    private const val FORGE_IMPACT_OFF = 0xAE8724 - VA_TO_FILE_DELTA
     private val FORGE_IMPACT_ORIG = byteArrayOf(0x60, 0x56, 0x03, 0xBD.toByte()) // STR S0, [X19, #0x354]
     private val FORGE_IMPACT_MAX = byteArrayOf(0x61, 0x56, 0x03, 0xBD.toByte())  // STR S1, [X19, #0x354]
 
-    // UI_forge.OnGUI() gem_inven[j] > 0 (bright icon): VA 0xAE9384
-    private const val FORGE_GEM_DRAW_OFF = 0xAE9384 - VA_TO_FILE_DELTA
-    private val FORGE_GEM_DRAW_ORIG = byteArrayOf(0xCD.toByte(), 0x00, 0x00, 0x54) // B.LE 0xAE939C
+    // UI_forge.OnGUI() gem_inven[j] > 0 (bright icon): VA 0xAE93BC
+    private const val FORGE_GEM_DRAW_OFF = 0xAE93BC - VA_TO_FILE_DELTA
+    private val FORGE_GEM_DRAW_ORIG = byteArrayOf(0xCD.toByte(), 0x00, 0x00, 0x54) // B.LE 0xAE93D4
 
-    // UI_forge.OnGUI() gem_inven[k] > 0 (allow select): VA 0xAEBDF4
-    private const val FORGE_GEM_SELECT_OFF = 0xAEBDF4 - VA_TO_FILE_DELTA
-    private val FORGE_GEM_SELECT_ORIG = byteArrayOf(0x8B.toByte(), 0x06, 0x00, 0x54) // B.LT 0xAEBEC4
+    // UI_forge.OnGUI() gem_inven[k] > 0 (allow select): VA 0xAEBE2C
+    private const val FORGE_GEM_SELECT_OFF = 0xAEBE2C - VA_TO_FILE_DELTA
+    private val FORGE_GEM_SELECT_ORIG = byteArrayOf(0x8B.toByte(), 0x06, 0x00, 0x54) // B.LT 0xAEBEFC
 
-    // UI_forge.OnGUI() gem_inven[select_gem]--: VA 0xAEC170
-    private const val FORGE_GEM_DEC_OFF = 0xAEC170 - VA_TO_FILE_DELTA
+    // UI_forge.OnGUI() gem_inven[select_gem]--: VA 0xAEC1A8
+    private const val FORGE_GEM_DEC_OFF = 0xAEC1A8 - VA_TO_FILE_DELTA
     private val FORGE_GEM_DEC_ORIG = byteArrayOf(0x29, 0x05, 0x00, 0x51) // SUB W9, W9, #1
 
     // Cha_Control.GainExp(float _amount): VA 0xA31F78 -> file offset 0xA2DF78
     private const val GAIN_EXP_OFF = 0xA31F78 - VA_TO_FILE_DELTA
     private val GAIN_EXP_ORIG = byteArrayOf(0x08, 0x40, 0x20, 0x1E) // FMOV S8, S0
-    private val GAIN_EXP_HOOK = byteArrayOf(0x04, 0x20, 0x04, 0x14) // B 0xB39F88
+    private val GAIN_EXP_HOOK = byteArrayOf(0x06, 0x20, 0x04, 0x14) // B 0xB39F90
 
-    // 10x EXP cave at VA 0xB39F88..0xB39F94 (file offset 0xB35F88, inside Crypto.IllegalUser)
-    private const val EXP_CAVE_OFF = 0xB39F88 - VA_TO_FILE_DELTA
+    // 10x EXP cave at VA 0xB39F90..0xB39F9C (inside Crypto.IllegalUser)
+    private const val EXP_CAVE_OFF = 0xB39F90 - VA_TO_FILE_DELTA
     private val EXP_CAVE = byteArrayOf(
         0x08, 0x90.toByte(), 0x24, 0x1E,          // FMOV S8, #10.0
         0x08, 0x08, 0x28, 0x1E,                   // FMUL S8, S0, S8
-        0xFB.toByte(), 0xDF.toByte(), 0xFB.toByte(), 0x17, // B 0xA31F7C
+        0xF9.toByte(), 0xDF.toByte(), 0xFB.toByte(), 0x17, // B 0xA31F7C
+    )
+
+    // UI_map.GetGeneral(): VA 0xAFFC58 -> force g_grade = 5 (6 stars, Lv 120 cap) on both Gold & Jade search
+    private const val GET_GENERAL_OFF = 0xAFFC58 - VA_TO_FILE_DELTA
+    private val GET_GENERAL_ORIG = byteArrayOf(
+        0x68, 0x62, 0x46, 0x79,                   // LDRH W8, [X19, #0x330]
+        0xF4.toByte(), 0x03, 0x00, 0x2A,          // MOV W20, W0
+    )
+    private val GET_GENERAL_SIX_STAR = byteArrayOf(
+        0xB4.toByte(), 0x00, 0x80.toByte(), 0x52, // MOV W20, #5
+        0x1F, 0x00, 0x00, 0x14,                   // B 0xAFFCD8
     )
 
     fun freeShopJadePacks(original: ByteArray): ByteArray {
@@ -147,6 +158,19 @@ internal object UndeadSlayerNativeEditor {
         ARM64_RET.copyInto(out, CAVE_ENTRY_OFF)
         EXP_CAVE.copyInto(out, EXP_CAVE_OFF)
         GAIN_EXP_HOOK.copyInto(out, GAIN_EXP_OFF)
+        return out
+    }
+
+    fun always6StarHeroSearch(original: ByteArray): ByteArray {
+        require(original.size >= GET_GENERAL_OFF + 8) {
+            "Unexpected libil2cpp.so size: ${original.size}"
+        }
+        val bytes = original.copyOfRange(GET_GENERAL_OFF, GET_GENERAL_OFF + 8)
+        require(bytes.contentEquals(GET_GENERAL_ORIG) || bytes.contentEquals(GET_GENERAL_SIX_STAR)) {
+            "Unsupported libil2cpp.so layout at UI_map.GetGeneral"
+        }
+        val out = original.copyOf()
+        GET_GENERAL_SIX_STAR.copyInto(out, GET_GENERAL_OFF)
         return out
     }
 }

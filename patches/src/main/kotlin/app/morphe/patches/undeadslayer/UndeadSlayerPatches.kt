@@ -59,3 +59,18 @@ val undeadSlayer10xExpBoost = rawResourcePatch(
         arm64.writeBytes(UndeadSlayerNativeEditor.expBoost10x(arm64.readBytes()))
     }
 }
+
+@Suppress("unused")
+val undeadSlayerAlways6StarHero = rawResourcePatch(
+    name = "Undead Slayer | Always 6-Star Hero Search",
+    description = "Forces UI_map.GetGeneral to always summon a 6-star hero (g_grade = 5, Lv 120 cap) on both Gold and Jade searches.",
+    default = true,
+) {
+    compatibleWith(UNDEAD_SLAYER_COMPATIBILITY)
+
+    execute {
+        val arm64 = get(UndeadSlayerNativeEditor.ARM64)
+        require(arm64.isFile) { "Missing ${UndeadSlayerNativeEditor.ARM64}" }
+        arm64.writeBytes(UndeadSlayerNativeEditor.always6StarHeroSearch(arm64.readBytes()))
+    }
+}

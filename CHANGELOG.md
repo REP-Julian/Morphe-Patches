@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.3.2
+
+### Patches & Base APK Updates for Undead Slayer (`com.nhncorp.skundeadgr`, v2.0.0 ARM64 port)
+
+- **Undead Slayer | Always 6-Star Hero Search** *(New)*
+  - Forces `UI_map.GetGeneral` to always summon a 6-star hero (`g_grade = 5`, Lv `120` cap) on both Gold and Jade searches.
+- **Updated Offsets & Base APK (`UndeadSlayer-arm64.apk`)**
+  - Fixed `imagenum` dynamic font rendering in `UIAspectHelper` (medal counts no longer overlap text in Captain Selection).
+  - Fixed bottom-right widescreen bar clipping during `Transmit` in `UI_general`.
+  - Updated app icon and re-verified all 4 Undead Slayer patch offsets.
+
 ## v1.3.0
 
 ### Patches for Undead Slayer (`com.nhncorp.skundeadgr`, v2.0.0 ARM64 port)
