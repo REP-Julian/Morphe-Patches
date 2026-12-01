@@ -16,7 +16,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Patches list
 
-> [v1.3.2](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **26 patches** · [Full details](PATCHES.md)
+> [v1.3.3](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **27 patches** · [Full details](PATCHES.md)
 
 ### Featured apps
 
@@ -66,7 +66,7 @@
       <br/>
       <sub><code>v2.0.0</code> · APK (ARM64)</sub>
       <br/>
-      <sub>4 patches</sub>
+      <sub>5 patches</sub>
     </td>
   </tr>
 </table>

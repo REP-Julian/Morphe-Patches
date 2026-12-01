@@ -74,3 +74,18 @@ val undeadSlayerAlways6StarHero = rawResourcePatch(
         arm64.writeBytes(UndeadSlayerNativeEditor.always6StarHeroSearch(arm64.readBytes()))
     }
 }
+
+@Suppress("unused")
+val undeadSlayerUnlockMenusAndSearch = rawResourcePatch(
+    name = "Undead Slayer | Unlock All Menus & Search",
+    description = "Unlocks SKILL, RECORD, TRAINING, FORGE, PET, and SEARCH in Story Mode from Stage 1.",
+    default = true,
+) {
+    compatibleWith(UNDEAD_SLAYER_COMPATIBILITY)
+
+    execute {
+        val arm64 = get(UndeadSlayerNativeEditor.ARM64)
+        require(arm64.isFile) { "Missing ${UndeadSlayerNativeEditor.ARM64}" }
+        arm64.writeBytes(UndeadSlayerNativeEditor.unlockAllMenusAndSearch(arm64.readBytes()))
+    }
+}

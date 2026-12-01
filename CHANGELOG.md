@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.3.3
+
+### Patches for Undead Slayer (`com.nhncorp.skundeadgr`, v2.0.0 ARM64 port)
+
+- **Undead Slayer | Unlock All Menus & Search** *(New)*
+  - Unlocks `SKILL`, `RECORD`, `TRAINING`, `FORGE`, `PET`, and `SEARCH` in Story Mode from Stage 1 (`UI_map.SetMenuOpen` + `UI_map.OnGUI`).
+
 ## v1.3.2
 
 ### Patches & Base APK Updates for Undead Slayer (`com.nhncorp.skundeadgr`, v2.0.0 ARM64 port)

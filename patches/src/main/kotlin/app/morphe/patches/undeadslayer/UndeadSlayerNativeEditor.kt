@@ -90,6 +90,15 @@ internal object UndeadSlayerNativeEditor {
         0x1F, 0x00, 0x00, 0x14,                   // B 0xAFFCD8
     )
 
+    // UI_map.SetMenuOpen(): VA 0xAFF224 -> B 0xAFF238 (always set menuopen = 5)
+    private const val SET_MENU_OPEN_OFF = 0xAFF224 - VA_TO_FILE_DELTA
+    private val SET_MENU_OPEN_ORIG = byteArrayOf(0x08, 0xE0.toByte(), 0x42, 0xB9.toByte()) // LDR W8, [X0, #0x2E0]
+    private val SET_MENU_OPEN_ALL = byteArrayOf(0x05, 0x00, 0x00, 0x14)                    // B 0xAFF238
+
+    // UI_map.OnGUI() SEARCH button: VA 0xB03AB8 -> NOP (bypass max_stage_index >= 4)
+    private const val MAP_SEARCH_OFF = 0xB03AB8 - VA_TO_FILE_DELTA
+    private val MAP_SEARCH_ORIG = byteArrayOf(0xAB.toByte(), 0x11, 0x00, 0x54) // B.LT 0xB03CEC
+
     fun freeShopJadePacks(original: ByteArray): ByteArray {
         require(original.size >= CASHSHOP_CAVE_OFF + CASHSHOP_CAVE.size) {
             "Unexpected libil2cpp.so size: ${original.size}"
@@ -171,6 +180,24 @@ internal object UndeadSlayerNativeEditor {
         }
         val out = original.copyOf()
         GET_GENERAL_SIX_STAR.copyInto(out, GET_GENERAL_OFF)
+        return out
+    }
+
+    fun unlockAllMenusAndSearch(original: ByteArray): ByteArray {
+        require(original.size >= MAP_SEARCH_OFF + 4) {
+            "Unexpected libil2cpp.so size: ${original.size}"
+        }
+        val menuBytes = original.copyOfRange(SET_MENU_OPEN_OFF, SET_MENU_OPEN_OFF + 4)
+        require(menuBytes.contentEquals(SET_MENU_OPEN_ORIG) || menuBytes.contentEquals(SET_MENU_OPEN_ALL)) {
+            "Unsupported libil2cpp.so layout at UI_map.SetMenuOpen"
+        }
+        val searchBytes = original.copyOfRange(MAP_SEARCH_OFF, MAP_SEARCH_OFF + 4)
+        require(searchBytes.contentEquals(MAP_SEARCH_ORIG) || searchBytes.contentEquals(ARM64_NOP)) {
+            "Unsupported libil2cpp.so layout at UI_map.OnGUI (SEARCH)"
+        }
+        val out = original.copyOf()
+        SET_MENU_OPEN_ALL.copyInto(out, SET_MENU_OPEN_OFF)
+        ARM64_NOP.copyInto(out, MAP_SEARCH_OFF)
         return out
     }
 }
