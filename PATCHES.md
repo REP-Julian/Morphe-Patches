@@ -77,7 +77,7 @@
 
 <a id="undead-slayer"></a>
 
-### Undead Slayer
+### <img src=".github/icons/undead-slayer.svg" width="32" align="absmiddle" alt=""/> Undead Slayer
 
 > **Package:** `com.nhncorp.skundeadgr` · **Target:** `2.0.0` (Unity 6 ARM64 port) · **Type:** `APK (ARM64)` · **3 patches** · [Download APK](https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.3.0/UndeadSlayer-arm64.apk)
 

@@ -58,6 +58,10 @@
       <sub>15 patches</sub>
     </td>
     <td align="center" width="180">
+      <a href="PATCHES.md#undead-slayer">
+        <img src=".github/icons/undead-slayer.svg" width="76" height="76" alt="Undead Slayer"/>
+      </a>
+      <br/>
       <a href="PATCHES.md#undead-slayer"><b>Undead Slayer</b></a>
       <br/>
       <sub><code>v2.0.0</code> · APK (ARM64)</sub>
