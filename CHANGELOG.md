@@ -11,6 +11,34 @@
 - **Undead Slayer | 10x EXP Boost**
   - Multiplies combat EXP gained via `Cha_Control.GainExp` by `10x`.
 
+## v1.2.1
+
+### Patches for XP Hero (`io.supercent.weaponrpg`, v26.2.0 – v27.2.0)
+
+- **XP Hero | Choose S-Ticket Trait** — Pick a specific S-Ticket trait when rolling traits (`Options`).
+- **XP Hero | Free Hero Evolve** — Makes hero evolution free.
+- **XP Hero | Free Hero Level Up** — Makes hero level-ups free.
+- **XP Hero | Free Hero Upgrade (0 Shards)** — Makes hero upgrades cost 0 shards.
+- **XP Hero | Free Party Skill Enhancements** — Makes party skill enhancements free.
+- **XP Hero | Free Rune Upgrades** — Makes rune upgrades free.
+- **XP Hero | Free S-Ticket Rolls** — Makes S-Ticket rolls free.
+- **XP Hero | Free Shops** — Makes in-game shop purchases free.
+- **XP Hero | Free Tickets & Return** — Free daily ticket refills (PvP / Boss Raid / Tomb / Tower) and instant Return.
+- **XP Hero | Free Trait Presets** — Unlocks and applies trait presets for free.
+- **XP Hero | Free Trait Rerolls** — Makes trait rerolls free.
+- **XP Hero | Hero Upgrade (1 Shard - Fallback)** — Fallback mode setting hero upgrades to 1 shard.
+- **XP Hero | Highest-Rarity Tomb Runes** — Forces highest-rarity rune drops in Heroes' Tomb.
+- **XP Hero | Massive EXP Multiplier** — Multiplies EXP gained (`Options`).
+- **XP Hero | Unlock All Heroes (FREE)** — Unlocks all heroes for free.
+
+## v1.2.0
+
+### Patches for Punch Hero (`com.gamevil.punchhero.glo`, v1.3.8)
+
+- **Punch Hero | Unlock All Costumes & Sets** — Unlocks all shop costumes and costume sets.
+- **Punch Hero | Zero Cost Shop & Upgrades** — Makes shop items, training, and skill upgrades free (`0` cost).
+- **Punch Hero | Unlock All Arcade Boxers** — Unlocks all Arcade opponents for selection.
+
 ## v1.0.2
 
 ### Patches for Last Extract (`com.xiaomo.lastextract`, v0.0.45)
