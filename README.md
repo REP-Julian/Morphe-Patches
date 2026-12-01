@@ -16,7 +16,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Patches list
 
-> [v1.2.1](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **22 patches** · [Full details](PATCHES.md)
+> [v1.3.0](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **25 patches** · [Full details](PATCHES.md)
 
 ### Featured apps
 
@@ -56,6 +56,13 @@
       <sub><code>v26.2 – v27.2</code> · XAPK</sub>
       <br/>
       <sub>15 patches</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="PATCHES.md#undead-slayer"><b>Undead Slayer</b></a>
+      <br/>
+      <sub><code>v2.0.0</code> · APK (ARM64)</sub>
+      <br/>
+      <sub>3 patches</sub>
     </td>
   </tr>
 </table>

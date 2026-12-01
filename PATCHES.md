@@ -8,7 +8,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Full Patch Catalog
 
-> [v1.2.1](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **22 patches** · [Back to README](README.md)
+> [v1.3.0](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **25 patches** · [Back to README](README.md)
 
 <br/>
 
@@ -70,6 +70,22 @@
 | **Highest-Rarity Tomb Runes** | Forces highest-rarity rune drops in Heroes' Tomb. | `27.0.0`, `27.2.0` | `OFF` |
 | **Massive EXP Multiplier** | Multiplies EXP gained (`Options`). | `27.0.0`, `27.2.0` | `OFF` |
 | **Unlock All Heroes (FREE)** | Unlocks all heroes for free. | `26.2.0`, `27.0.0`, `27.2.0` | `OFF` |
+
+<br/>
+
+<img src=".github/divider.svg" width="100%" alt=""/>
+
+<a id="undead-slayer"></a>
+
+### Undead Slayer
+
+> **Package:** `com.nhncorp.skundeadgr` · **Target:** `2.0.0` (Unity 6 ARM64 port) · **Type:** `APK (ARM64)` · **3 patches** · [Download APK](https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.3.0/UndeadSlayer-arm64.apk)
+
+| Patch | Description | Default |
+| :--- | :--- | :---: |
+| **Free Shop ($0 Jade Packs)** | Sets all real-money Jade bundle prices in `UI_cashshop` to `0` and grants Jade via `Test_CashBuy` without faking currency balances. | `ON` |
+| **Max +4 Forge Upgrade & Free Gems** | Sets Forge hammer gauge to max (`208f` / `+4`) on first hit and allows upgrading without consuming gems. | `ON` |
+| **10x EXP Boost** | Multiplies combat EXP gained via `Cha_Control.GainExp` by `10x`. | `ON` |
 
 <br/>
 
