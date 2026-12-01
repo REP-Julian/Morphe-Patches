@@ -18,7 +18,7 @@
 
 ### <img src=".github/icons/last-extract.svg" width="32" align="absmiddle" alt=""/> Last Extract
 
-> **Package:** `com.xiaomo.lastextract` · **Target:** `0.0.45` · **Type:** `XAPK (ARM64)` · **4 patches**
+> **Package:** `com.xiaomo.lastextract` · **Target:** `0.0.45` · **Type:** `XAPK (ARM64)` · **4 patches** · [Google Play](https://play.google.com/store/apps/details?id=com.xiaomo.lastextract)
 
 | Patch | Description | Default |
 | :--- | :--- | :---: |
@@ -35,7 +35,7 @@
 
 ### <img src=".github/icons/punch-hero.svg" width="32" align="absmiddle" alt=""/> Punch Hero
 
-> **Package:** `com.gamevil.punchhero.glo` · **Target:** `1.3.8` · **Type:** `APK (ARM64)` · **3 patches**
+> **Package:** `com.gamevil.punchhero.glo` · **Target:** `1.3.8` · **Type:** `APK (ARM64)` · **3 patches** · [APKMirror](https://www.apkmirror.com/apk/gamevil/punch-hero/)
 
 | Patch | Description | Default |
 | :--- | :--- | :---: |
@@ -51,7 +51,7 @@
 
 ### <img src=".github/icons/xp-hero.svg" width="32" align="absmiddle" alt=""/> XP Hero
 
-> **Package:** `io.supercent.weaponrpg` · **Targets:** `26.2.0` · `27.0.0` · `27.2.0` · **Type:** `XAPK (ARM64)` · **15 patches**
+> **Package:** `io.supercent.weaponrpg` · **Targets:** `26.2.0` · `27.0.0` · `27.2.0` · **Type:** `XAPK (ARM64)` · **15 patches** · [Google Play](https://play.google.com/store/apps/details?id=io.supercent.weaponrpg)
 
 | Patch | Description | Targets | Default |
 | :--- | :--- | :--- | :---: |
