@@ -35,7 +35,7 @@
 
 ### <img src=".github/icons/punch-hero.svg" width="32" align="absmiddle" alt=""/> Punch Hero
 
-> **Package:** `com.gamevil.punchhero.glo` · **Target:** `1.3.8` · **Type:** `APK (ARM64)` · **3 patches** · [APKMirror](https://www.apkmirror.com/apk/gamevil/punch-hero/)
+> **Package:** `com.gamevil.punchhero.glo` · **Target:** `1.3.8` · **Type:** `APK (ARM64)` · **3 patches** · [Download APK](https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.2.0/punch-hero-1-3-8-arm64.apk)
 
 | Patch | Description | Default |
 | :--- | :--- | :---: |
