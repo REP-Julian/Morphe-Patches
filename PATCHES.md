@@ -113,7 +113,7 @@
 
 <a id="mini-militia"></a>
 
-### <img src=".github/icons/mini-militia.jpg" width="32" align="absmiddle" alt=""/> Mini Militia
+### <img src=".github/icons/mini-militia.svg" width="32" align="absmiddle" alt=""/> Mini Militia
 
 > **Package:** `com.appsomniacs.da2` · **Target:** `5.6.0` · **Type:** `APKS (ARM64)` · **4 patches** · [Download APKS](https://apkcube.com/mini-militia-war-io/com.appsomniacs.da2)
 

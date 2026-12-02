@@ -79,9 +79,11 @@
       <br/>
       <sub>5 patches</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="180">
       <a href="PATCHES.md#mini-militia">
-        <img src=".github/icons/mini-militia.jpg" width="76" height="76" alt="Mini Militia"/>
+        <img src=".github/icons/mini-militia.svg" width="76" height="76" alt="Mini Militia"/>
       </a>
       <br/>
       <a href="PATCHES.md#mini-militia"><b>Mini Militia</b></a>
