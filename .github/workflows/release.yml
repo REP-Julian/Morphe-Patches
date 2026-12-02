@@ -170,6 +170,10 @@ jobs:
                           if key in files:
                               scope = label
                               break
+                      if not scope:
+                          fm = re.search(r"patches/src/main/kotlin/app/(?:morphe|lopikss)/patches/([^/]+)/", files)
+                          if fm and fm.group(1) != "shared":
+                              scope = fm.group(1)
                   bullet = f"* **{scope}:** {desc} {link}" if scope else f"* {desc} {link}"
                   if ctype == "feat":
                       feats.append(bullet)
