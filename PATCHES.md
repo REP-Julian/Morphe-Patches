@@ -95,7 +95,7 @@
 
 <a id="they-are-coming"></a>
 
-### <img src=".github/icons/they-are-coming.png" width="32" align="absmiddle" alt=""/> They Are Coming
+### <img src=".github/icons/they-are-coming.svg" width="32" align="absmiddle" alt=""/> They Are Coming
 
 > **Package:** `dev.onhit.theyarecoming` · **Target:** `1.30.1` · **Type:** `APKS (ARM64)` · **4 patches** · [Download APKS](https://apkcube.com/they-are-coming/dev.onhit.theyarecoming)
 

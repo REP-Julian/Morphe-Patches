@@ -70,7 +70,7 @@
     </td>
     <td align="center" width="180">
       <a href="PATCHES.md#they-are-coming">
-        <img src=".github/icons/they-are-coming.png" width="76" height="76" alt="They Are Coming"/>
+        <img src=".github/icons/they-are-coming.svg" width="76" height="76" alt="They Are Coming"/>
       </a>
       <br/>
       <a href="PATCHES.md#they-are-coming"><b>They Are Coming</b></a>
