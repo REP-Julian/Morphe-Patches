@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.14.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.13.0...v1.14.0) (2026-12-02)
+
+### ✨ New Features
+
+* **mini-militia:** add velocity prediction to Auto Aim and post-update same-frame Melee Aura ([e0f8f77](https://github.com/REP-Julian/Morphe-Patches/commit/e0f8f7737db67780f08b3d875bfbd4b57a2a151f))
+
 ## [1.13.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.12.0...v1.13.0) (2026-12-02)
 
 ### ✨ New Features
