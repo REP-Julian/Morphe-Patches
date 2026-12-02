@@ -78,8 +78,9 @@ val miniMilitiaLevelOneUnlocksPatch = rawResourcePatch(
 
 @Suppress("unused")
 val miniMilitiaOverlayMenuPatch = bytecodePatch(
-    name = "Mini Militia | Overlay Mod Menu",
-    description = "Injects the interactive Mini Militia overlay mod menu (combat, movement, speed presets, and drone zoom).",
+    name = "Mini Militia | Overlay Mod Menu (Experimental)",
+    description = "Experimental: injects the interactive Mini Militia overlay mod menu (combat, movement, speed presets, and drone zoom).",
+    default = false,
 ) {
     compatibleWith(MINI_MILITIA_COMPATIBILITY)
     dependsOn(miniMilitiaOverlayNativeLibPatch)
@@ -133,8 +134,9 @@ val miniMilitiaRemoveAdsPatch = rawResourcePatch(
 
 @Suppress("unused")
 val miniMilitiaFixFacebookAndMicroGPatch = bytecodePatch(
-    name = "Mini Militia | Fix Facebook Login & MicroG Support",
-    description = "Forces CustomTab/WebView OAuth for Facebook login and bypasses Google Play Services signature checks for MicroG/GmsCore.",
+    name = "Mini Militia | Fix Facebook Login & MicroG Support (Experimental)",
+    description = "Experimental: forces CustomTab/WebView OAuth for Facebook login and bypasses Google Play Services signature checks for MicroG/GmsCore.",
+    default = false,
 ) {
     compatibleWith(MINI_MILITIA_COMPATIBILITY)
 

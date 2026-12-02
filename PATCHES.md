@@ -8,7 +8,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Full Patch Catalog
 
-> [v1.5.0](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **36 patches** · [Back to README](README.md)
+> [v1.5.1](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **36 patches** · [Back to README](README.md)
 
 <br/>
 
@@ -120,9 +120,9 @@
 | Patch | Description | Default |
 | :--- | :--- | :---: |
 | **Level 1 Unlocks** | Unlocks Avatar, Armory, Store, Custom Games, Rewards, and Friends at level 1. | `ON` |
-| **Overlay Mod Menu** | Injects the interactive Mini Militia overlay mod menu (combat, movement, speed presets, and drone zoom). | `ON` |
 | **Remove Ads** | Blocks forced interstitial ads while keeping rewarded video callbacks safe. | `ON` |
-| **Fix Facebook Login & MicroG Support** | Forces CustomTab/WebView OAuth for Facebook login and bypasses Google Play Services signature checks for MicroG/GmsCore. | `ON` |
+| **Overlay Mod Menu (Experimental)** | Experimental: injects the interactive Mini Militia overlay mod menu (combat, movement, speed presets, and drone zoom). | `OFF` |
+| **Fix Facebook Login & MicroG Support (Experimental)** | Experimental: forces CustomTab/WebView OAuth for Facebook login and bypasses Google Play Services signature checks for MicroG/GmsCore. | `OFF` |
 
 <br/>
 

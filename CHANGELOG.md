@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5.1
+
+### Patches for Mini Militia (`com.appsomniacs.da2`, v5.6.0 APKS)
+
+- Marked **Mini Militia | Overlay Mod Menu (Experimental)** and **Mini Militia | Fix Facebook Login & MicroG Support (Experimental)** as experimental and disabled by default (`default = false`).
+
 ## v1.5.0
 
 ### Patches for Mini Militia (`com.appsomniacs.da2`, v5.6.0 APKS)
