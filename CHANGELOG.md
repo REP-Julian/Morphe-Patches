@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.13.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.12.0...v1.13.0) (2026-12-02)
+
+### ✨ New Features
+
+* **mini-militia:** add Gas/Prox/EMP bullet types and aim-snapped Melee Auto-Kill Aura ([8a0d820](https://github.com/REP-Julian/Morphe-Patches/commit/8a0d820552fca42da3eba53f3af8833c66406af2))
+
 ## v1.5.2
 
 ### Patches for Mini Militia (`com.appsomniacs.da2`, v5.6.0 APKS)
