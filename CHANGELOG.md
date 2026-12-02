@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.15.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.14.0...v1.15.0) (2026-12-02)
+
+### ✨ New Features
+
+* **mini-militia:** add Multi-Shot 3x, 0.05s Rapid Fire, Instant Auto-Heal, Super Thrust dash, and REP-Julian Credits tab ([f9f2f95](https://github.com/REP-Julian/Morphe-Patches/commit/f9f2f95f86cc04dd1e55a46fa438fd1d4eb7af48))
+
 ## [1.14.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.13.0...v1.14.0) (2026-12-02)
 
 ### ✨ New Features
