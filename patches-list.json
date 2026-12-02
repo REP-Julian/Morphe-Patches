@@ -192,60 +192,6 @@
       "options": []
     },
     {
-      "name": "SFG2 | Disable Ads & CheckGG",
-      "description": "Disables ad checks/display (HasAd, CanShowAd, ShowAd) and GameGuardian check (CheckGG) in libUE4.so.",
-      "default": false,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.ForgeGames.SpecialForcesGroup2",
-          "name": "Special Forces Group 2",
-          "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#181C34",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "4.21",
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "SFG2 | Unlock Skins & Custom Colors",
-      "description": "Bypasses weapon skin and custom color scheme ownership checks in libUE4.so (CanBuySkin, ClickSkinButton).",
-      "default": false,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.ForgeGames.SpecialForcesGroup2",
-          "name": "Special Forces Group 2",
-          "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#181C34",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "4.21",
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
       "name": "They Are Coming | Day Adder (Experimental)",
       "description": "Experimental (bannable on leaderboards): adds a configurable number of days (1-9999) when finishing the shop in CampaignShop.Finish.",
       "default": false,
