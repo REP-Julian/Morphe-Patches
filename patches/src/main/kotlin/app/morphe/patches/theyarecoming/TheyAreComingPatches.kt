@@ -84,3 +84,18 @@ val theyAreComingDayAdderExperimental = rawResourcePatch(
         arm64.writeBytes(TheyAreComingNativeEditor.addCampaignDays(arm64.readBytes(), days))
     }
 }
+
+@Suppress("unused")
+val theyAreComingNoAds = rawResourcePatch(
+    name = "They Are Coming | No Ads & Instant Rewards",
+    description = "Enables PlayerModel.adFree, disables AdMob/Unity interstitial ads, and auto-grants rewarded ad bonuses without watching ads.",
+    default = true,
+) {
+    compatibleWith(THEY_ARE_COMING_COMPATIBILITY)
+
+    execute {
+        val arm64 = get(TheyAreComingNativeEditor.ARM64)
+        require(arm64.isFile) { "Missing ${TheyAreComingNativeEditor.ARM64}" }
+        arm64.writeBytes(TheyAreComingNativeEditor.noAdsAndInstantRewards(arm64.readBytes()))
+    }
+}

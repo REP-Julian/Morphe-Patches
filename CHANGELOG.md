@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.4.1
+
+### Patches for They Are Coming (`dev.onhit.theyarecoming`, v1.30.1 APKS)
+
+- **They Are Coming | No Ads & Instant Rewards** *(New)*
+  - Enables `PlayerModel.adFree`, disables AdMob/Unity interstitial ads (`AdMob.CanShowInterstitialAd` / `ShowInterstitialAd`), and auto-grants rewarded ad bonuses (`AdMob.ShowRewardedAd` / `AdHandler.Show`) without watching ads.
+
 ## v1.4.0
 
 ### Patches for They Are Coming (`dev.onhit.theyarecoming`, v1.30.1 APKS)

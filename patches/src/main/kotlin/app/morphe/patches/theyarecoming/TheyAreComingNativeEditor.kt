@@ -68,6 +68,48 @@ internal object TheyAreComingNativeEditor {
     private const val DAY_CAVE_OFF = DAY_CAVE_VA - VA_TO_FILE_DELTA
     private val DAY_CAVE_ORIG_PREFIX = byteArrayOf(0xFF.toByte(), 0x83.toByte(), 0x01, 0xD1.toByte())
 
+    // No Ads & Instant Rewards:
+    //   DO.get_Player() ret (VA 0x010BFBA0) -> cave at AspectRatioController.SetWindowLongPtr64 (VA 0x010ACA14)
+    //     sets PlayerModel.adFree (0x30) = true
+    //   AdMob.CanShowInterstitialAd (VA 0x010A88CC) -> return false
+    //   AdMob.ShowInterstitialAd    (VA 0x010A8C34) -> ret
+    //   AdMob.CanShowRewardedAd     (VA 0x010A8F94) -> return true
+    //   AdMob.ShowRewardedAd        (VA 0x010A923C) -> invoke userRewardEarnedCallback (x2) immediately
+    //   AdHandler.IsReady           (VA 0x010A629C) -> return true
+    //   AdHandler.Show              (VA 0x010A65E0) -> invoke onCompleted (0x60) immediately
+    private const val GET_PLAYER_RET_VA = 0x010BFBA0
+    private const val GET_PLAYER_RET_OFF = GET_PLAYER_RET_VA - VA_TO_FILE_DELTA
+    private val GET_PLAYER_RET_ORIG = byteArrayOf(0xC0.toByte(), 0x03, 0x5F, 0xD6.toByte())
+
+    private const val ADFREE_CAVE_VA = 0x010ACA14
+    private const val ADFREE_CAVE_OFF = ADFREE_CAVE_VA - VA_TO_FILE_DELTA
+    private val ADFREE_CAVE_ORIG_PREFIX = byteArrayOf(0xFF.toByte(), 0x83.toByte(), 0x01, 0xD1.toByte())
+
+    private const val ADMOB_CAN_INTER_OFF = 0x010A88CC - VA_TO_FILE_DELTA
+    private val ADMOB_CAN_INTER_ORIG = byteArrayOf(0xE9.toByte(), 0x23, 0xBC.toByte(), 0x6D, 0xFE.toByte(), 0x0B, 0x00, 0xF9.toByte())
+    private val RETURN_FALSE = byteArrayOf(0xE0.toByte(), 0x03, 0x1F, 0x2A, 0xC0.toByte(), 0x03, 0x5F, 0xD6.toByte())
+
+    private const val ADMOB_SHOW_INTER_OFF = 0x010A8C34 - VA_TO_FILE_DELTA
+    private val ADMOB_SHOW_INTER_ORIG = byteArrayOf(0xFE.toByte(), 0x0F, 0x1E, 0xF8.toByte())
+    private val ARM64_RET = byteArrayOf(0xC0.toByte(), 0x03, 0x5F, 0xD6.toByte())
+
+    private const val ADMOB_CAN_REWARD_OFF = 0x010A8F94 - VA_TO_FILE_DELTA
+    private val ADMOB_CAN_REWARD_ORIG = byteArrayOf(0xFE.toByte(), 0x0F, 0x1D, 0xF8.toByte(), 0xF6.toByte(), 0x57, 0x01, 0xA9.toByte())
+    private val RETURN_TRUE = byteArrayOf(0x20, 0x00, 0x80.toByte(), 0x52, 0xC0.toByte(), 0x03, 0x5F, 0xD6.toByte())
+
+    private const val ADMOB_SHOW_REWARD_VA = 0x010A923C
+    private const val ADMOB_SHOW_REWARD_OFF = ADMOB_SHOW_REWARD_VA - VA_TO_FILE_DELTA
+    private val ADMOB_SHOW_REWARD_ORIG_PREFIX = byteArrayOf(0xFE.toByte(), 0x5F, 0xBD.toByte(), 0xA9.toByte())
+    private const val ACTION_INVOKE_VA = 0x01B2C7D8
+
+    private const val ADHANDLER_READY_OFF = 0x010A629C - VA_TO_FILE_DELTA
+    private val ADHANDLER_READY_ORIG = byteArrayOf(0xFE.toByte(), 0x57, 0xBE.toByte(), 0xA9.toByte(), 0xF4.toByte(), 0x4F, 0x01, 0xA9.toByte())
+
+    private const val ADHANDLER_SHOW_VA = 0x010A65E0
+    private const val ADHANDLER_SHOW_OFF = ADHANDLER_SHOW_VA - VA_TO_FILE_DELTA
+    private val ADHANDLER_SHOW_ORIG_PREFIX = byteArrayOf(0xFE.toByte(), 0x0F, 0x1D, 0xF8.toByte())
+    private const val UNITY_EVENT_INVOKE_VA = 0x0222AE58
+
     private fun intToLeBytes(insn: Int): ByteArray = byteArrayOf(
         (insn and 0xFF).toByte(),
         ((insn ushr 8) and 0xFF).toByte(),
@@ -169,6 +211,76 @@ internal object TheyAreComingNativeEditor {
             intToLeBytes(0x0B090108).copyInto(out, DAY_CAVE_OFF + 4)
             encodeBranch(DAY_CAVE_VA + 8, DAY_ADD_VA + 4).copyInto(out, DAY_CAVE_OFF + 8)
         }
+        return out
+    }
+
+    fun noAdsAndInstantRewards(original: ByteArray): ByteArray {
+        require(original.size >= GET_PLAYER_RET_OFF + 4) {
+            "Unexpected libil2cpp.so size: ${original.size}"
+        }
+        val adFreeBranch = encodeBranch(GET_PLAYER_RET_VA, ADFREE_CAVE_VA)
+        val retCur = original.copyOfRange(GET_PLAYER_RET_OFF, GET_PLAYER_RET_OFF + 4)
+        require(retCur.contentEquals(GET_PLAYER_RET_ORIG) || retCur.contentEquals(adFreeBranch)) {
+            "Unsupported libil2cpp.so layout at DO.get_Player"
+        }
+        val caveCur = original.copyOfRange(ADFREE_CAVE_OFF, ADFREE_CAVE_OFF + 4)
+        require(caveCur.contentEquals(ADFREE_CAVE_ORIG_PREFIX) || caveCur.contentEquals(byteArrayOf(0x60, 0x00, 0x00, 0xB4.toByte()))) {
+            "Unsupported libil2cpp.so layout at AspectRatioController.SetWindowLongPtr64 cave"
+        }
+
+        val canInterCur = original.copyOfRange(ADMOB_CAN_INTER_OFF, ADMOB_CAN_INTER_OFF + 8)
+        require(canInterCur.contentEquals(ADMOB_CAN_INTER_ORIG) || canInterCur.contentEquals(RETURN_FALSE)) {
+            "Unsupported libil2cpp.so layout at AdMob.CanShowInterstitialAd"
+        }
+        val showInterCur = original.copyOfRange(ADMOB_SHOW_INTER_OFF, ADMOB_SHOW_INTER_OFF + 4)
+        require(showInterCur.contentEquals(ADMOB_SHOW_INTER_ORIG) || showInterCur.contentEquals(ARM64_RET)) {
+            "Unsupported libil2cpp.so layout at AdMob.ShowInterstitialAd"
+        }
+        val canRewardCur = original.copyOfRange(ADMOB_CAN_REWARD_OFF, ADMOB_CAN_REWARD_OFF + 8)
+        require(canRewardCur.contentEquals(ADMOB_CAN_REWARD_ORIG) || canRewardCur.contentEquals(RETURN_TRUE)) {
+            "Unsupported libil2cpp.so layout at AdMob.CanShowRewardedAd"
+        }
+
+        val admobShowRewardPatch = byteArrayOf(
+            0x62, 0x00, 0x00, 0xB4.toByte(),             // CBZ X2, +12 (ret)
+            0xE0.toByte(), 0x03, 0x02, 0xAA.toByte(),    // MOV X0, X2
+            0xE1.toByte(), 0x03, 0x1F, 0xAA.toByte(),    // MOV X1, XZR
+        ) + encodeBranch(ADMOB_SHOW_REWARD_VA + 12, ACTION_INVOKE_VA) + ARM64_RET
+        val showRewardCur = original.copyOfRange(ADMOB_SHOW_REWARD_OFF, ADMOB_SHOW_REWARD_OFF + 4)
+        require(showRewardCur.contentEquals(ADMOB_SHOW_REWARD_ORIG_PREFIX) || showRewardCur.contentEquals(admobShowRewardPatch.copyOfRange(0, 4))) {
+            "Unsupported libil2cpp.so layout at AdMob.ShowRewardedAd"
+        }
+
+        val readyCur = original.copyOfRange(ADHANDLER_READY_OFF, ADHANDLER_READY_OFF + 8)
+        require(readyCur.contentEquals(ADHANDLER_READY_ORIG) || readyCur.contentEquals(RETURN_TRUE)) {
+            "Unsupported libil2cpp.so layout at AdHandler.IsReady"
+        }
+
+        val adHandlerShowPatch = byteArrayOf(
+            0x00, 0x30, 0x40, 0xF9.toByte(),             // LDR X0, [X0, #0x60] (onCompleted)
+            0x60, 0x00, 0x00, 0xB4.toByte(),             // CBZ X0, +12 (ret)
+            0xE1.toByte(), 0x03, 0x1F, 0xAA.toByte(),    // MOV X1, XZR
+        ) + encodeBranch(ADHANDLER_SHOW_VA + 12, UNITY_EVENT_INVOKE_VA) + ARM64_RET
+        val adHandlerShowCur = original.copyOfRange(ADHANDLER_SHOW_OFF, ADHANDLER_SHOW_OFF + 4)
+        require(adHandlerShowCur.contentEquals(ADHANDLER_SHOW_ORIG_PREFIX) || adHandlerShowCur.contentEquals(adHandlerShowPatch.copyOfRange(0, 4))) {
+            "Unsupported libil2cpp.so layout at AdHandler.Show"
+        }
+
+        val out = original.copyOf()
+        adFreeBranch.copyInto(out, GET_PLAYER_RET_OFF)
+        byteArrayOf(
+            0x60, 0x00, 0x00, 0xB4.toByte(),             // CBZ X0, +12 (ret)
+            0x28, 0x00, 0x80.toByte(), 0x52,             // MOV W8, #1
+            0x08, 0xC0.toByte(), 0x00, 0x39,             // STRB W8, [X0, #0x30] (adFree = true)
+        ).copyInto(out, ADFREE_CAVE_OFF)
+        ARM64_RET.copyInto(out, ADFREE_CAVE_OFF + 12)
+
+        RETURN_FALSE.copyInto(out, ADMOB_CAN_INTER_OFF)
+        ARM64_RET.copyInto(out, ADMOB_SHOW_INTER_OFF)
+        RETURN_TRUE.copyInto(out, ADMOB_CAN_REWARD_OFF)
+        admobShowRewardPatch.copyInto(out, ADMOB_SHOW_REWARD_OFF)
+        RETURN_TRUE.copyInto(out, ADHANDLER_READY_OFF)
+        adHandlerShowPatch.copyInto(out, ADHANDLER_SHOW_OFF)
         return out
     }
 }
