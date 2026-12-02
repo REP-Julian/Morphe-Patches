@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5.2
+
+### Patches for Mini Militia (`com.appsomniacs.da2`, v5.6.0 APKS)
+
+- Fixed `INSTALL_FAILED_INVALID_APK: Failed to extract native libraries, res=-2` when installing patched `.apks` by setting `android:extractNativeLibs="true"` in `AndroidManifest.xml` for native-modifying patches.
+
 ## v1.5.1
 
 ### Patches for Mini Militia (`com.appsomniacs.da2`, v5.6.0 APKS)

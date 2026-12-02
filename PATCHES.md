@@ -8,7 +8,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Full Patch Catalog
 
-> [v1.5.1](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **36 patches** · [Back to README](README.md)
+> [v1.5.2](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **36 patches** · [Back to README](README.md)
 
 <br/>
 

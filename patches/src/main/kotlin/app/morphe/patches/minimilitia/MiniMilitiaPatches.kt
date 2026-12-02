@@ -6,6 +6,8 @@ import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.rawResourcePatch
+import app.morphe.patcher.patch.resourcePatch
+import org.w3c.dom.Element
 
 private val MINI_MILITIA_COMPATIBILITY = Compatibility(
     name = "Mini Militia",
@@ -20,6 +22,15 @@ private val MINI_MILITIA_COMPATIBILITY = Compatibility(
 
 private const val LIB_COCOS2DCPP = "lib/arm64-v8a/libcocos2dcpp.so"
 private const val LIB_MODMENU = "lib/arm64-v8a/libmodmenu.so"
+
+private val miniMilitiaExtractNativeLibsPatch = resourcePatch {
+    execute {
+        document("AndroidManifest.xml").use { document ->
+            val application = document.getElementsByTagName("application").item(0) as? Element
+            application?.setAttribute("android:extractNativeLibs", "true")
+        }
+    }
+}
 
 private val miniMilitiaOverlayNativeLibPatch = rawResourcePatch {
     execute {
@@ -42,6 +53,7 @@ val miniMilitiaLevelOneUnlocksPatch = rawResourcePatch(
     description = "Unlocks Avatar, Armory, Store, Custom Games, Rewards, and Friends at level 1.",
 ) {
     compatibleWith(MINI_MILITIA_COMPATIBILITY)
+    dependsOn(miniMilitiaExtractNativeLibsPatch)
 
     execute {
         MiniMilitiaNativeEditor.applyPatches(
@@ -83,7 +95,7 @@ val miniMilitiaOverlayMenuPatch = bytecodePatch(
     default = false,
 ) {
     compatibleWith(MINI_MILITIA_COMPATIBILITY)
-    dependsOn(miniMilitiaOverlayNativeLibPatch)
+    dependsOn(miniMilitiaExtractNativeLibsPatch, miniMilitiaOverlayNativeLibPatch)
     extendWith("minimilitia/classes.dex")
 
     execute {
@@ -104,6 +116,7 @@ val miniMilitiaRemoveAdsPatch = rawResourcePatch(
     description = "Blocks forced interstitial ads while keeping rewarded video callbacks safe.",
 ) {
     compatibleWith(MINI_MILITIA_COMPATIBILITY)
+    dependsOn(miniMilitiaExtractNativeLibsPatch)
 
     execute {
         MiniMilitiaNativeEditor.applyPatches(
