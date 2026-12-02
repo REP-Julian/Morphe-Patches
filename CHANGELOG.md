@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.4.0
+
+### Patches for They Are Coming (`dev.onhit.theyarecoming`, v1.30.1 APKS)
+
+- **They Are Coming | Free Campaign Shop** *(New)*
+  - Bypasses `CampaignModel.balance` checks and skips subtracting balance when buying non-gold items in `CampaignShop.Choose`.
+- **They Are Coming | Free Gold Shop (Experimental)** *(New)*
+  - Bypasses `PlayerModel.gold` checks and skips subtracting gold when buying gold items in `CampaignShop.Choose`.
+- **They Are Coming | Force Unlock Campaign Shop (Experimental)** *(New)*
+  - Unlocks day-locked (`buyableAfterDay` / `unbuyableAfterDay`), prerequisite-locked (`requireItem`), and gold-locked items in `CampaignShop.Start`.
+- **They Are Coming | Day Adder (Experimental)** *(New)*
+  - Adds a configurable number of days (`1–9999`, `Days to Add` option) when finishing the shop in `CampaignShop.Finish` (updates leaderboard; experimental/bannable).
+
 ## v1.3.3
 
 ### Patches for Undead Slayer (`com.nhncorp.skundeadgr`, v2.0.0 ARM64 port)
