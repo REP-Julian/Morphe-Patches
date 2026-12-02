@@ -154,6 +154,22 @@ jobs:
               m = pat.match(subj)
               if m:
                   ctype, scope, desc = m.group(1).lower(), m.group(2), m.group(3)
+                  if not scope:
+                      files = subprocess.check_output(
+                          ["git", "diff-tree", "--no-commit-id", "--name-only", "-r", full_h],
+                          text=True,
+                      ).lower()
+                      for key, label in [
+                          ("minimilitia", "mini-militia"),
+                          ("theyarecoming", "they-are-coming"),
+                          ("undeadslayer", "undead-slayer"),
+                          ("xphero", "xp-hero"),
+                          ("lastextract", "last-extract"),
+                          ("punchhero", "punch-hero"),
+                      ]:
+                          if key in files:
+                              scope = label
+                              break
                   bullet = f"* **{scope}:** {desc} {link}" if scope else f"* {desc} {link}"
                   if ctype == "feat":
                       feats.append(bullet)
