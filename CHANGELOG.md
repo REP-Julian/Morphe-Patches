@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.5.0
+
+### Patches for Mini Militia (`com.appsomniacs.da2`, v5.6.0 APKS)
+
+- **Mini Militia | Level 1 Unlocks** *(New)*
+  - Unlocks Avatar, Armory, Store, Custom Games, Rewards, and Friends at level 1.
+- **Mini Militia | Overlay Mod Menu** *(New)*
+  - Injects the interactive Mini Militia overlay mod menu (combat, movement, speed presets, and drone zoom).
+- **Mini Militia | Remove Ads** *(New)*
+  - Blocks forced interstitial ads while keeping rewarded video callbacks safe.
+- **Mini Militia | Fix Facebook Login & MicroG Support** *(New)*
+  - Forces CustomTab/WebView OAuth for Facebook login and bypasses Google Play Services signature checks for MicroG/GmsCore.
+
 ## v1.4.1
 
 ### Patches for They Are Coming (`dev.onhit.theyarecoming`, v1.30.1 APKS)

@@ -8,7 +8,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Full Patch Catalog
 
-> [v1.4.1](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **32 patches** · [Back to README](README.md)
+> [v1.5.0](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **36 patches** · [Back to README](README.md)
 
 <br/>
 
@@ -106,6 +106,23 @@
 | **Free Gold Shop (Experimental)** | Experimental: bypasses `PlayerModel.gold` checks and skips subtracting gold when buying gold items in `CampaignShop.Choose`. | `OFF` |
 | **Force Unlock Campaign Shop (Experimental)** | Experimental: unlocks day-locked (`buyableAfterDay` / `unbuyableAfterDay`), prerequisite-locked (`requireItem`), and gold-locked items in `CampaignShop.Start`. | `OFF` |
 | **Day Adder (Experimental)** | Experimental (bannable on leaderboards): adds a configurable number of days (`1–9999`) when finishing the shop in `CampaignShop.Finish`. | `OFF` |
+
+<br/>
+
+<img src=".github/divider.svg" width="100%" alt=""/>
+
+<a id="mini-militia"></a>
+
+### <img src=".github/icons/mini-militia.jpg" width="32" align="absmiddle" alt=""/> Mini Militia
+
+> **Package:** `com.appsomniacs.da2` · **Target:** `5.6.0` · **Type:** `APKS (ARM64)` · **4 patches** · [Download APKS](https://apkcube.com/mini-militia-war-io/com.appsomniacs.da2)
+
+| Patch | Description | Default |
+| :--- | :--- | :---: |
+| **Level 1 Unlocks** | Unlocks Avatar, Armory, Store, Custom Games, Rewards, and Friends at level 1. | `ON` |
+| **Overlay Mod Menu** | Injects the interactive Mini Militia overlay mod menu (combat, movement, speed presets, and drone zoom). | `ON` |
+| **Remove Ads** | Blocks forced interstitial ads while keeping rewarded video callbacks safe. | `ON` |
+| **Fix Facebook Login & MicroG Support** | Forces CustomTab/WebView OAuth for Facebook login and bypasses Google Play Services signature checks for MicroG/GmsCore. | `ON` |
 
 <br/>
 

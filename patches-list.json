@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "patches": [
     {
       "name": "Last Extract | Fix Return-to-Base & Sweep Crash",
@@ -100,6 +100,114 @@
           "targets": [
             {
               "version": "0.0.45",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Mini Militia | Fix Facebook Login & MicroG Support",
+      "description": "Forces CustomTab/WebView OAuth for Facebook login and bypasses Google Play Services signature checks for MicroG/GmsCore.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.appsomniacs.da2",
+          "name": "Mini Militia",
+          "description": "Download: https://apkcube.com/mini-militia-war-io/com.appsomniacs.da2",
+          "apkFileType": "APKS",
+          "appIconColor": "#4E5D3B",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.6.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Mini Militia | Level 1 Unlocks",
+      "description": "Unlocks Avatar, Armory, Store, Custom Games, Rewards, and Friends at level 1.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.appsomniacs.da2",
+          "name": "Mini Militia",
+          "description": "Download: https://apkcube.com/mini-militia-war-io/com.appsomniacs.da2",
+          "apkFileType": "APKS",
+          "appIconColor": "#4E5D3B",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.6.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Mini Militia | Overlay Mod Menu",
+      "description": "Injects the interactive Mini Militia overlay mod menu (combat, movement, speed presets, and drone zoom).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.appsomniacs.da2",
+          "name": "Mini Militia",
+          "description": "Download: https://apkcube.com/mini-militia-war-io/com.appsomniacs.da2",
+          "apkFileType": "APKS",
+          "appIconColor": "#4E5D3B",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.6.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Mini Militia | Remove Ads",
+      "description": "Blocks forced interstitial ads while keeping rewarded video callbacks safe.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.appsomniacs.da2",
+          "name": "Mini Militia",
+          "description": "Download: https://apkcube.com/mini-militia-war-io/com.appsomniacs.da2",
+          "apkFileType": "APKS",
+          "appIconColor": "#4E5D3B",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.6.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
