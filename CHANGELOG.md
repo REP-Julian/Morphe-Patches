@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.15.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.15.0...v1.15.1) (2026-12-03)
+
+### 🐛 Bug Fixes
+
+* **mini-militia:** real-time mod menu toggle restore, unlimited bullet range, and enhanced Facebook/MicroG patch ([15c057e](https://github.com/REP-Julian/Morphe-Patches/commit/15c057e19603db7940398147bff36996ec49f567))
+
 ## [1.15.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.14.0...v1.15.0) (2026-12-02)
 
 ### ✨ New Features
