@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src=".github/banner.svg?v=1.15.2-clean" alt="REP-Julian Morphe Patches" width="100%"/>
+<img src=".github/banner.svg?v=1.15.2" alt="REP-Julian Morphe Patches" width="100%"/>
 
 <br/><br/>
 
 [![Latest Release](https://img.shields.io/github/v/release/REP-Julian/Morphe-Patches?style=for-the-badge&label=RELEASE&logo=github&labelColor=0f172a&color=38bdf8)](https://github.com/REP-Julian/Morphe-Patches/releases/latest)
 [![Build Status](https://img.shields.io/github/actions/workflow/status/REP-Julian/Morphe-Patches/release.yml?style=for-the-badge&label=BUILD&logo=githubactions&labelColor=0f172a&color=22c55e)](https://github.com/REP-Julian/Morphe-Patches/actions)
-[![Patches](https://img.shields.io/badge/PATCHES-37-a855f7?style=for-the-badge&labelColor=0f172a)](PATCHES.md)
+[![Patches](https://img.shields.io/badge/PATCHES-37-a855f7?style=for-the-badge&labelColor=0f172a)](#all-patches)
 [![License](https://img.shields.io/badge/LICENSE-GPLv3-c084fc?style=for-the-badge&labelColor=0f172a)](LICENSE)
 
 <br/>
@@ -23,7 +23,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Supported Games
 
-> **[v1.15.2](https://github.com/REP-Julian/Morphe-Patches/releases/latest)** · `main` · **6 apps** · **37 patches** · [Changelog](CHANGELOG.md) · [Full details](PATCHES.md)
+> **[v1.15.2](https://github.com/REP-Julian/Morphe-Patches/releases/latest)** · `main` · **6 apps** · **37 patches** · [Changelog](CHANGELOG.md)
 
 | Game | Package | Target Version | Format | Patches |
 | :--- | :--- | :---: | :---: | :---: |
@@ -40,7 +40,7 @@
 
 <a id="last-extract"></a>
 <details>
-<summary><b>Last Extract</b> — 4 patches (`v0.0.45` · <code>XAPK</code>)</summary>
+<summary><b>Last Extract</b> — 4 patches (<code>v0.0.45</code> · <code>XAPK</code>)</summary>
 
 | Default | Patch | Description |
 | :---: | :--- | :--- |
@@ -53,7 +53,7 @@
 
 <a id="mini-militia"></a>
 <details>
-<summary><b>Mini Militia</b> — 4 patches (`v5.6.0` · <code>APKS</code>)</summary>
+<summary><b>Mini Militia</b> — 4 patches (<code>v5.6.0</code> · <code>APKS</code>)</summary>
 
 | Default | Patch | Description |
 | :---: | :--- | :--- |
@@ -66,7 +66,7 @@
 
 <a id="punch-hero"></a>
 <details>
-<summary><b>Punch Hero</b> — 4 patches (`v1.3.8` · <code>APK</code>)</summary>
+<summary><b>Punch Hero</b> — 4 patches (<code>v1.3.8</code> · <code>APK</code>)</summary>
 
 | Default | Patch | Description |
 | :---: | :--- | :--- |
@@ -79,7 +79,7 @@
 
 <a id="they-are-coming"></a>
 <details>
-<summary><b>They Are Coming</b> — 5 patches (`v1.30.1` · <code>APKS</code>)</summary>
+<summary><b>They Are Coming</b> — 5 patches (<code>v1.30.1</code> · <code>APKS</code>)</summary>
 
 | Default | Patch | Description |
 | :---: | :--- | :--- |
@@ -93,7 +93,7 @@
 
 <a id="undead-slayer"></a>
 <details>
-<summary><b>Undead Slayer</b> — 5 patches (`v2.0.0` · <code>APK</code>)</summary>
+<summary><b>Undead Slayer</b> — 5 patches (<code>v2.0.0</code> · <code>APK</code>)</summary>
 
 | Default | Patch | Description |
 | :---: | :--- | :--- |
@@ -107,7 +107,7 @@
 
 <a id="xp-hero"></a>
 <details>
-<summary><b>XP Hero</b> — 15 patches (`v27.2.0` – `v27.0.0` · <code>XAPK</code>)</summary>
+<summary><b>XP Hero</b> — 15 patches (<code>v27.2.0</code> – <code>v27.0.0</code> · <code>XAPK</code>)</summary>
 
 | Default | Patch | Description |
 | :---: | :--- | :--- |

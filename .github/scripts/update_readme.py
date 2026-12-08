@@ -121,10 +121,11 @@ def main() -> None:
                 *rows,
             ]
         )
+        ver_html = re.sub(r"`([^`]+)`", r"<code>\1</code>", app["versions"])
         details_blocks.append(
             f'<a id="{slug}"></a>\n'
             f"<details>\n"
-            f"<summary><b>{name}</b> — {cnt} {'patch' if cnt == 1 else 'patches'} ({app['versions']} · <code>{app['apkFileType']}</code>)</summary>\n\n"
+            f"<summary><b>{name}</b> — {cnt} {'patch' if cnt == 1 else 'patches'} ({ver_html} · <code>{app['apkFileType']}</code>)</summary>\n\n"
             f"{patch_table}\n\n"
             f"</details>"
         )
@@ -139,7 +140,7 @@ def main() -> None:
 
 [![Latest Release](https://img.shields.io/github/v/release/{REPO}?style=for-the-badge&label=RELEASE&logo=github&labelColor=0f172a&color=38bdf8)](https://github.com/{REPO}/releases/latest)
 [![Build Status](https://img.shields.io/github/actions/workflow/status/{REPO}/release.yml?style=for-the-badge&label=BUILD&logo=githubactions&labelColor=0f172a&color=22c55e)](https://github.com/{REPO}/actions)
-[![Patches](https://img.shields.io/badge/PATCHES-{total_patches}-a855f7?style=for-the-badge&labelColor=0f172a)](PATCHES.md)
+[![Patches](https://img.shields.io/badge/PATCHES-{total_patches}-a855f7?style=for-the-badge&labelColor=0f172a)](#all-patches)
 [![License](https://img.shields.io/badge/LICENSE-GPLv3-c084fc?style=for-the-badge&labelColor=0f172a)](LICENSE)
 
 <br/>
@@ -156,7 +157,7 @@ def main() -> None:
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Supported Games
 
-> **[v{ver}](https://github.com/{REPO}/releases/latest)** · `main` · **{app_count} apps** · **{total_patches} patches** · [Changelog](CHANGELOG.md) · [Full details](PATCHES.md)
+> **[v{ver}](https://github.com/{REPO}/releases/latest)** · `main` · **{app_count} apps** · **{total_patches} patches** · [Changelog](CHANGELOG.md)
 
 {games_table}
 
