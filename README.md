@@ -16,7 +16,7 @@
 
 ## <img src=".github/icons/patches-icon.svg" width="28" align="absmiddle" alt=""/> Patches list
 
-> [v1.5.2](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **36 patches** · [Full details](PATCHES.md)
+> [v1.15.2](https://github.com/REP-Julian/Morphe-Patches/releases/latest) · `main` · **37 patches** · [Full details](PATCHES.md)
 
 ### Featured apps
 
@@ -44,7 +44,7 @@
       <br/>
       <sub><code>v1.3.8</code> · APK</sub>
       <br/>
-      <sub>3 patches</sub>
+      <sub>4 patches</sub>
     </td>
     <td align="center" width="180">
       <a href="PATCHES.md#xp-hero">
