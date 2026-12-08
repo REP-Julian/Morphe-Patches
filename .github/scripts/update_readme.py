@@ -75,26 +75,7 @@ def main() -> None:
 
     app_count = len(apps)
 
-    # 1. Update .github/banner.svg
-    banner_path = ".github/banner.svg"
-    if os.path.exists(banner_path):
-        with open(banner_path, "r", encoding="utf-8") as f:
-            banner = f.read()
-        banner = re.sub(r">v\d+\.\d+\.\d+</text>", f">v{ver}</text>", banner)
-        banner = re.sub(
-            r">\d+ APPS?</text>",
-            f">{app_count} {'APP' if app_count == 1 else 'APPS'}</text>",
-            banner,
-        )
-        banner = re.sub(
-            r">\d+ PATCH(?:ES)?</text>",
-            f">{total_patches} {'PATCH' if total_patches == 1 else 'PATCHES'}</text>",
-            banner,
-        )
-        with open(banner_path, "w", encoding="utf-8") as f:
-            f.write(banner)
-
-    # 2. Build Supported Games table
+    # 1. Build Supported Games table
     table_rows = []
     for app in apps.values():
         name = app["name"]
