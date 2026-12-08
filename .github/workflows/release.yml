@@ -235,6 +235,11 @@ jobs:
                           counts[name] = counts.get(name, 0) + 1
               readme = open("README.md", "r", encoding="utf-8").read()
               readme = re.sub(
+                  r'\.github/banner\.svg(?:\?v=[^"]+)?',
+                  f'.github/banner.svg?v={ver}',
+                  readme,
+              )
+              readme = re.sub(
                   r"> \[v[^\]]+\]\((https://github\.com/[^)]+/releases/latest)\) · `main` · \*\*\d+ patches\*\*",
                   f"> [v{ver}](\\1) · `main` · **{total_patches} patches**",
                   readme,

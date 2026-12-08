@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/banner.svg" alt="REP-Julian Morphe Patches" width="100%"/>
+<img src=".github/banner.svg?v=1.15.2" alt="REP-Julian Morphe Patches" width="100%"/>
 
 <br/><br/>
 
