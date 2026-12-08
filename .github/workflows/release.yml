@@ -249,6 +249,15 @@ jobs:
                   )
               with open("README.md", "w", encoding="utf-8") as f:
                   f.write(readme)
+
+              if os.path.exists(".github/banner.svg"):
+                  banner = open(".github/banner.svg", "r", encoding="utf-8").read()
+                  app_cnt = len(counts)
+                  banner = re.sub(r">v\d+\.\d+\.\d+</text>", f">v{ver}</text>", banner)
+                  banner = re.sub(r">\d+ APPS?</text>", f">{app_cnt} {'APP' if app_cnt == 1 else 'APPS'}</text>", banner)
+                  banner = re.sub(r">\d+ PATCH(?:ES)?</text>", f">{total_patches} {'PATCH' if total_patches == 1 else 'PATCHES'}</text>", banner)
+                  with open(".github/banner.svg", "w", encoding="utf-8") as f:
+                      f.write(banner)
           PY
 
       - name: Commit & Tag as Bot
@@ -256,7 +265,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add gradle.properties patches-list.json patches-bundle.json CHANGELOG.md README.md
+          git add gradle.properties patches-list.json patches-bundle.json CHANGELOG.md README.md .github/banner.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore(release): v${{ steps.meta.outputs.version }} [skip ci]"
             git push origin HEAD:main
