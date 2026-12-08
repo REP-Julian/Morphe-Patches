@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.15.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.15.1...v1.15.2) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* **punch-hero:** add Fix Skill Unlock Popup patch for stuck post-match popup ([4e9bfe5](https://github.com/REP-Julian/Morphe-Patches/commit/4e9bfe59c6a25f9c5e2edc9734728a106b3b8556))
+
 ## [1.15.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.15.0...v1.15.1) (2026-12-03)
 
 ### 🐛 Bug Fixes
