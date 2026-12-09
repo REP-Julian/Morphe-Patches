@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.20.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.19.2...v1.20.0) (2026-12-09)
+
+### ✨ New Features
+
+* **growcastle:** add auto-protection, PiP Mode, and Pocket Lock ([225590b](https://github.com/REP-Julian/Morphe-Patches/commit/225590b07a2c6dd642fadcdfea3ee8258018bdac))
+
 ## [1.19.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.19.1...v1.19.2) (2026-12-09)
 
 ### ✨ New Features
