@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.17.5](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.4...v1.17.5) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** balance symmetrical HUD columns, 2-line GAME title, and compact MORPHE pill ([2f5c0f7](https://github.com/REP-Julian/Morphe-Patches/commit/2f5c0f758087f3ff4d82e283ca3b1c539f07c662))
+
 ## [1.17.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.3...v1.17.4) (2026-12-09)
 
 ### 🐛 Bug Fixes

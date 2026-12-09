@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T00:49:41",
-  "description": "## [1.17.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.3...v1.17.4) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** render real game app icon in HUD ring and widen RAM column spacing ([e88f1ee](https://github.com/REP-Julian/Morphe-Patches/commit/e88f1ee39b30124f18964d6f105e2b2134c22f07))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.17.4/patches-1.17.4.mpp",
+  "created_at": "2026-12-09T00:54:56",
+  "description": "## [1.17.5](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.4...v1.17.5) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** balance symmetrical HUD columns, 2-line GAME title, and compact MORPHE pill ([2f5c0f7](https://github.com/REP-Julian/Morphe-Patches/commit/2f5c0f758087f3ff4d82e283ca3b1c539f07c662))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.17.5/patches-1.17.5.mpp",
   "signature_download_url": "",
-  "version": "1.17.4"
+  "version": "1.17.5"
 }
