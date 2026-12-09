@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.8](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.7...v1.18.8) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** remove non-working Auto Play toggle from OverlayMenu ([c93bcd8](https://github.com/REP-Julian/Morphe-Patches/commit/c93bcd8effc3498bd9214d7f05a00b11605b78ce))
+
 ## [1.18.7](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.6...v1.18.7) (2026-12-09)
 
 ### 🐛 Bug Fixes
