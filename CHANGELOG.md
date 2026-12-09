@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.20.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.20.0...v1.20.1) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** link libstdc++ statically in libmodmenu.so to fix startup crash ([d719c58](https://github.com/REP-Julian/Morphe-Patches/commit/d719c58d4d37767db35aae42dd7684612b2a5b36))
+
 ## [1.20.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.19.2...v1.20.0) (2026-12-09)
 
 ### ✨ New Features
