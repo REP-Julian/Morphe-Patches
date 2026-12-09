@@ -64,7 +64,7 @@
       <br/>
       <a href="PATCHES.md#undead-slayer"><b>Undead Slayer</b></a>
       <br/>
-      <sub><code>v2.0.0</code> · APK (ARM64)</sub>
+      <sub><code>v2.0.0</code> · APK </sub>
       <br/>
       <sub>5 patches</sub>
     </td>
