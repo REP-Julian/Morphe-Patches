@@ -2,6 +2,16 @@
 
 ## [1.19.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.19.1...v1.19.2) (2026-12-09)
 
+### ✨ New Features
+
+* **growcastle:** add Auto Skill 0s (get_AutoSkillCoolTime) ([e5acba5](https://github.com/REP-Julian/Morphe-Patches/commit/e5acba56ae593c5ab230c5749ec790f4375a20e2))
+
+### 🐛 Bug Fixes
+
+* **growcastle:** bump Bonus Gold/XP to 2X, remove non-working Atk Speed & XP Boost ([54cb76e](https://github.com/REP-Julian/Morphe-Patches/commit/54cb76ecddd2fa7010a6bf7636a7384e16a9dab6))
+
+## [1.19.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.19.1...v1.19.2) (2026-12-09)
+
 ### 🐛 Bug Fixes
 
 * **growcastle:** bump Bonus Gold/XP to 2X, remove non-working Atk Speed & XP Boost ([54cb76e](https://github.com/REP-Julian/Morphe-Patches/commit/54cb76ecddd2fa7010a6bf7636a7384e16a9dab6))
