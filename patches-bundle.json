@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T00:29:51",
-  "description": "## [1.17.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.16.0...v1.17.0) (2026-12-09)",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.17.0/patches-1.17.0.mpp",
+  "created_at": "2026-12-09T00:32:13",
+  "description": "## [1.17.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.0...v1.17.1) (2026-12-09)\n\n### 📦 Changes\n\n* **grow-castle:** update Overlay menu count to 23 (remove duplicated toggles) ([091f54d](https://github.com/REP-Julian/Morphe-Patches/commit/091f54d4c35644696168112d8cfb3b7dc74b507d))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.17.1/patches-1.17.1.mpp",
   "signature_download_url": "",
-  "version": "1.17.0"
+  "version": "1.17.1"
 }

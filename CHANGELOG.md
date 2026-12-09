@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.17.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.0...v1.17.1) (2026-12-09)
+
+### 📦 Changes
+
+* **grow-castle:** update Overlay menu count to 23 (remove duplicated toggles) ([091f54d](https://github.com/REP-Julian/Morphe-Patches/commit/091f54d4c35644696168112d8cfb3b7dc74b507d))
+
 ## [1.17.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.16.0...v1.17.0) (2026-12-09)
 
 ## [1.15.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.15.1...v1.15.2) (2026-12-08)
