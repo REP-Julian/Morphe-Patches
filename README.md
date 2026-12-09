@@ -94,7 +94,7 @@
     </td>
     <td align="center" width="180">
       <a href="PATCHES.md#grow-castle">
-        <img src=".github/icons/grow-castle.jpg" width="76" height="76" alt="Grow Castle"/>
+        <img src=".github/icons/grow-castle.svg" width="76" height="76" alt="Grow Castle"/>
       </a>
       <br/>
       <a href="PATCHES.md#grow-castle"><b>Grow Castle</b></a>

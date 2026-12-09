@@ -130,7 +130,7 @@
 
 <a id="grow-castle"></a>
 
-### <img src=".github/icons/grow-castle.jpg" width="32" align="absmiddle" alt=""/> Grow Castle
+### <img src=".github/icons/grow-castle.svg" width="32" align="absmiddle" alt=""/> Grow Castle
 
 > **Package:** `com.raongames.growcastle` · **Target:** `1.51.10` · **Type:** `APKS (ARM64)` · **5 patches** · [Download APKS](https://apkcube.com/grow-castle-tower-defense/com.raongames.growcastle/download)
 
