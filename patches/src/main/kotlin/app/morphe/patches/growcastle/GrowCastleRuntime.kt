@@ -11,6 +11,13 @@ internal val growCastleExtractNativeLibsPatch = resourcePatch {
         document("AndroidManifest.xml").use { document ->
             val application = document.getElementsByTagName("application").item(0) as? Element
             application?.setAttribute("android:extractNativeLibs", "true")
+
+            val activities = document.getElementsByTagName("activity")
+            for (i in 0 until activities.length) {
+                val activity = activities.item(i) as? Element ?: continue
+                activity.setAttribute("android:supportsPictureInPicture", "true")
+                activity.setAttribute("android:resizeableActivity", "true")
+            }
         }
     }
 }
