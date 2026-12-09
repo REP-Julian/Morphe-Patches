@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.17.1",
+  "version": "1.17.2",
   "patches": [
     {
       "name": "Last Extract | Fix Return-to-Base & Sweep Crash",
@@ -219,9 +219,9 @@
       "options": []
     },
     {
-      "name": "Overlay menu",
-      "description": "Adds the MORPHE floating overlay menu with 23 runtime toggles for GrowCastle.",
-      "default": true,
+      "name": "Overlay menu (Experimental)",
+      "description": "Experimental: adds the MORPHE floating overlay menu with 23 runtime toggles for GrowCastle.",
+      "default": false,
       "category": null,
       "compatiblePackages": [
         {

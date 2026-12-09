@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.17.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.1...v1.17.2) (2026-12-09)
+
+### 📦 Changes
+
+* **grow-castle:** mark Overlay menu experimental and default off ([c554941](https://github.com/REP-Julian/Morphe-Patches/commit/c554941c9f21e8f0f2a4a74e7a35bf4421f7f8a1))
+
 ## [1.17.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.0...v1.17.1) (2026-12-09)
 
 ### 📦 Changes
