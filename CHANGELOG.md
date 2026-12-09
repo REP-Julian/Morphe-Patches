@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.3...v1.18.4) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** use addInstructions at end of onCreate in HighFpsPatch and NoAdsPatch to avoid clobbering v0 ([490d302](https://github.com/REP-Julian/Morphe-Patches/commit/490d3024e87415b1d6372054eaebe85f8deabc45))
+
 ## [1.18.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.2...v1.18.3) (2026-12-09)
 
 ### 🐛 Bug Fixes

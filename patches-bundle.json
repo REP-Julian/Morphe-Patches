@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T01:29:18",
-  "description": "## [1.18.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.2...v1.18.3) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** use actual move-result register and hook Android 11+ InstallSourceInfo getters in SpoofInstallSourcePatch ([91f0cb5](https://github.com/REP-Julian/Morphe-Patches/commit/91f0cb585f916f403763435b11d379650242ec7d))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.3/patches-1.18.3.mpp",
+  "created_at": "2026-12-09T01:31:05",
+  "description": "## [1.18.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.3...v1.18.4) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** use addInstructions at end of onCreate in HighFpsPatch and NoAdsPatch to avoid clobbering v0 ([490d302](https://github.com/REP-Julian/Morphe-Patches/commit/490d3024e87415b1d6372054eaebe85f8deabc45))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.4/patches-1.18.4.mpp",
   "signature_download_url": "",
-  "version": "1.18.3"
+  "version": "1.18.4"
 }
