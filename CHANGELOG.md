@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.6...v1.18.0) (2026-12-09)
+
+### ✨ New Features
+
+* **grow-castle:** replace Auto Skill with Auto Play (free auto battle + fast auto-skill) and add Wave Skip +5/+10/+30 ([c44d158](https://github.com/REP-Julian/Morphe-Patches/commit/c44d158c567efab8d810789397b016a3ff0c4009))
+
 ## [1.17.6](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.5...v1.17.6) (2026-12-09)
 
 ### 🐛 Bug Fixes

@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T00:56:46",
-  "description": "## [1.17.6](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.5...v1.17.6) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** resize WindowManager overlay layout when expanding MORPHE HUD ([a1f5224](https://github.com/REP-Julian/Morphe-Patches/commit/a1f5224efbb9cb58da3554209e00a7a67bcf1f37))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.17.6/patches-1.17.6.mpp",
+  "created_at": "2026-12-09T01:06:20",
+  "description": "## [1.18.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.6...v1.18.0) (2026-12-09)\n\n### ✨ New Features\n\n* **grow-castle:** replace Auto Skill with Auto Play (free auto battle + fast auto-skill) and add Wave Skip +5/+10/+30 ([c44d158](https://github.com/REP-Julian/Morphe-Patches/commit/c44d158c567efab8d810789397b016a3ff0c4009))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.0/patches-1.18.0.mpp",
   "signature_download_url": "",
-  "version": "1.17.6"
+  "version": "1.18.0"
 }
