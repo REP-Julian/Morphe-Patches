@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T10:18:56",
-  "description": "## [1.19.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.9...v1.19.0) (2026-12-09)\n\n### ✨ New Features\n\n* **growcastle:** compact slim overlay menu with collapsible telemetry ([712d345](https://github.com/REP-Julian/Morphe-Patches/commit/712d345760ead14c0984617d7419fa58c00dedbb))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.19.0/patches-1.19.0.mpp",
+  "created_at": "2026-12-09T10:50:59",
+  "description": "## [1.19.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.19.0...v1.19.1) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** restore full MORPHE text on floating pill ([7a5dfea](https://github.com/REP-Julian/Morphe-Patches/commit/7a5dfea68d1c678beda86146b96e17c580308a3d))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.19.1/patches-1.19.1.mpp",
   "signature_download_url": "",
-  "version": "1.19.0"
+  "version": "1.19.1"
 }

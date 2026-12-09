@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.19.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.19.0...v1.19.1) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** restore full MORPHE text on floating pill ([7a5dfea](https://github.com/REP-Julian/Morphe-Patches/commit/7a5dfea68d1c678beda86146b96e17c580308a3d))
+
 ## [1.19.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.9...v1.19.0) (2026-12-09)
 
 ### ✨ New Features
