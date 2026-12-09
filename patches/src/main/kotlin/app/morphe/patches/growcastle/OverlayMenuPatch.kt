@@ -10,6 +10,8 @@ val overlayMenuPatch = bytecodePatch(
     default = false,
 ) {
     compatibleWith("com.raongames.growcastle"("1.51.10"))
+    dependsOn(growCastleExtractNativeLibsPatch, growCastleNativeLibPatch)
+    extendWith("growcastle/classes.dex")
 
     execute {
         val activity = mutableClassDefBy("Lcom/unity3d/player/UnityPlayerActivity;")

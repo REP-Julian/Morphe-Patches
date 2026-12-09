@@ -9,6 +9,8 @@ val highFpsPatch = bytecodePatch(
     description = "Unlocks 120 FPS rendering (vSyncCount=0, targetFrameRate=120) without altering game simulation speed.",
 ) {
     compatibleWith("com.raongames.growcastle"("1.51.10"))
+    dependsOn(growCastleExtractNativeLibsPatch, growCastleNativeLibPatch)
+    extendWith("growcastle/classes.dex")
 
     execute {
         val activity = mutableClassDefBy("Lcom/unity3d/player/UnityPlayerActivity;")

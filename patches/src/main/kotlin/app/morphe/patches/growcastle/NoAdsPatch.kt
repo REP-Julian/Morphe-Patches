@@ -9,6 +9,8 @@ val noAdsPatch = bytecodePatch(
     description = "Disables in-game ads by forcing CanShowAd() (0x22196D4) to return false.",
 ) {
     compatibleWith("com.raongames.growcastle"("1.51.10"))
+    dependsOn(growCastleExtractNativeLibsPatch, growCastleNativeLibPatch)
+    extendWith("growcastle/classes.dex")
 
     execute {
         val activity = mutableClassDefBy("Lcom/unity3d/player/UnityPlayerActivity;")
