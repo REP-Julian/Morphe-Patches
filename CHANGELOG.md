@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.7](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.6...v1.18.7) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** patch AutoBattle.get_Price, LeftSubcribeSeconds, and OnSpendSubcribeTime for Auto Play ([1696a3e](https://github.com/REP-Julian/Morphe-Patches/commit/1696a3ef75c2ff885ba9a759013e9ad8827a957f))
+
 ## [1.18.6](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.5...v1.18.6) (2026-12-09)
 
 ### 🐛 Bug Fixes
