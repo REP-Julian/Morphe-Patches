@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.6](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.5...v1.18.6) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** harden risky toggles to safe 4/5+ values and auto-enable anti-cheat bypass ([7fbc8a5](https://github.com/REP-Julian/Morphe-Patches/commit/7fbc8a562269c1405f383b5c25b424087b6d601d))
+
 ## [1.18.5](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.4...v1.18.5) (2026-12-09)
 
 ### 🐛 Bug Fixes

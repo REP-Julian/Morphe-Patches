@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T01:44:14",
-  "description": "## [1.18.5](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.4...v1.18.5) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** remove Wave Skip +5/+10/+30 toggles to avoid server wave-jump flags ([e2ff3bf](https://github.com/REP-Julian/Morphe-Patches/commit/e2ff3bf7eaf533af9cce1ec890c7b6557c7a4e50))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.5/patches-1.18.5.mpp",
+  "created_at": "2026-12-09T01:50:07",
+  "description": "## [1.18.6](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.5...v1.18.6) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** harden risky toggles to safe 4/5+ values and auto-enable anti-cheat bypass ([7fbc8a5](https://github.com/REP-Julian/Morphe-Patches/commit/7fbc8a562269c1405f383b5c25b424087b6d601d))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.6/patches-1.18.6.mpp",
   "signature_download_url": "",
-  "version": "1.18.5"
+  "version": "1.18.6"
 }
