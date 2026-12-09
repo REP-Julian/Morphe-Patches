@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.20.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.20.1...v1.20.2) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** enable supportsPictureInPicture in AndroidManifest.xml ([0460e4e](https://github.com/REP-Julian/Morphe-Patches/commit/0460e4e4e849fe0be9fefad3ef96e4b9aebdbe3e))
+
 ## [1.20.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.20.0...v1.20.1) (2026-12-09)
 
 ### 🐛 Bug Fixes
