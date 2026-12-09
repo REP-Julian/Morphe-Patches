@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T01:06:20",
-  "description": "## [1.18.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.6...v1.18.0) (2026-12-09)\n\n### ✨ New Features\n\n* **grow-castle:** replace Auto Skill with Auto Play (free auto battle + fast auto-skill) and add Wave Skip +5/+10/+30 ([c44d158](https://github.com/REP-Julian/Morphe-Patches/commit/c44d158c567efab8d810789397b016a3ff0c4009))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.0/patches-1.18.0.mpp",
+  "created_at": "2026-12-09T01:12:07",
+  "description": "## [1.18.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.0...v1.18.1) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** inject growcastle/classes.dex, libmodmenu.so, and extractNativeLibs=true to prevent startup crash ([d7b0825](https://github.com/REP-Julian/Morphe-Patches/commit/d7b0825d549e2af9c6371042504edc8c435b3d33))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.1/patches-1.18.1.mpp",
   "signature_download_url": "",
-  "version": "1.18.0"
+  "version": "1.18.1"
 }

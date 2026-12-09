@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.0...v1.18.1) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** inject growcastle/classes.dex, libmodmenu.so, and extractNativeLibs=true to prevent startup crash ([d7b0825](https://github.com/REP-Julian/Morphe-Patches/commit/d7b0825d549e2af9c6371042504edc8c435b3d33))
+
 ## [1.18.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.6...v1.18.0) (2026-12-09)
 
 ### ✨ New Features
