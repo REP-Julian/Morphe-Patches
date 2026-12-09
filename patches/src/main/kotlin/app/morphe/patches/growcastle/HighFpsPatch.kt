@@ -1,6 +1,6 @@
 package app.morphe.patches.growcastle
 
-import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.bytecodePatch
 
 @Suppress("unused")
@@ -15,9 +15,14 @@ val highFpsPatch = bytecodePatch(
     execute {
         val activity = mutableClassDefBy("Lcom/unity3d/player/UnityPlayerActivity;")
         val onCreate = activity.methods.first { it.name == "onCreate" }
-        onCreate.addInstruction(
-            1,
-            "const/16 v0, 0x19\nconst/4 v1, 0x1\ninvoke-static {v0, v1}, Lcom/modmenu/OverlayMenu;->nativeSetFlag(IZ)V"
+        val insertIdx = onCreate.implementation!!.instructions.size - 1
+        onCreate.addInstructions(
+            insertIdx,
+            """
+                const/16 v0, 0x19
+                const/4 v1, 0x1
+                invoke-static {v0, v1}, Lcom/modmenu/OverlayMenu;->nativeSetFlag(IZ)V
+            """.trimIndent()
         )
     }
 }
