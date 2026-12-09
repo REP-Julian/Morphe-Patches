@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.17.6](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.5...v1.17.6) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** resize WindowManager overlay layout when expanding MORPHE HUD ([a1f5224](https://github.com/REP-Julian/Morphe-Patches/commit/a1f5224efbb9cb58da3554209e00a7a67bcf1f37))
+
 ## [1.17.5](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.4...v1.17.5) (2026-12-09)
 
 ### 🐛 Bug Fixes
