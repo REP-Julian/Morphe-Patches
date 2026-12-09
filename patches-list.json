@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.18.2",
+  "version": "1.18.3",
   "patches": [
     {
       "name": "Last Extract | Fix Return-to-Base & Sweep Crash",
@@ -382,7 +382,7 @@
     },
     {
       "name": "Spoof install source",
-      "description": "Spoofs PackageManager.getInstallerPackageName to return com.android.vending (Google Play Store).",
+      "description": "Spoofs PackageManager and InstallSourceInfo installer getters to return com.android.vending (Google Play Store).",
       "default": true,
       "category": null,
       "compatiblePackages": [

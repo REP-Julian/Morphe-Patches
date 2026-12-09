@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.2...v1.18.3) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** use actual move-result register and hook Android 11+ InstallSourceInfo getters in SpoofInstallSourcePatch ([91f0cb5](https://github.com/REP-Julian/Morphe-Patches/commit/91f0cb585f916f403763435b11d379650242ec7d))
+
 ## [1.18.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.1...v1.18.2) (2026-12-09)
 
 ### 🐛 Bug Fixes
