@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T01:31:05",
-  "description": "## [1.18.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.3...v1.18.4) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** use addInstructions at end of onCreate in HighFpsPatch and NoAdsPatch to avoid clobbering v0 ([490d302](https://github.com/REP-Julian/Morphe-Patches/commit/490d3024e87415b1d6372054eaebe85f8deabc45))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.4/patches-1.18.4.mpp",
+  "created_at": "2026-12-09T01:44:14",
+  "description": "## [1.18.5](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.4...v1.18.5) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** remove Wave Skip +5/+10/+30 toggles to avoid server wave-jump flags ([e2ff3bf](https://github.com/REP-Julian/Morphe-Patches/commit/e2ff3bf7eaf533af9cce1ec890c7b6557c7a4e50))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.5/patches-1.18.5.mpp",
   "signature_download_url": "",
-  "version": "1.18.4"
+  "version": "1.18.5"
 }

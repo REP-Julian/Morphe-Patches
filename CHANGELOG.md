@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.5](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.4...v1.18.5) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** remove Wave Skip +5/+10/+30 toggles to avoid server wave-jump flags ([e2ff3bf](https://github.com/REP-Julian/Morphe-Patches/commit/e2ff3bf7eaf533af9cce1ec890c7b6557c7a4e50))
+
 ## [1.18.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.3...v1.18.4) (2026-12-09)
 
 ### 🐛 Bug Fixes
