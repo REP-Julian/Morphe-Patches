@@ -6,7 +6,7 @@ import app.morphe.patcher.patch.bytecodePatch
 @Suppress("unused")
 val overlayMenuPatch = bytecodePatch(
     name = "Overlay menu",
-    description = "Adds the MORPHE floating overlay menu with 26 runtime toggles for GrowCastle.",
+    description = "Adds the MORPHE floating overlay menu with 23 runtime toggles for GrowCastle.",
 ) {
     compatibleWith("com.raongames.growcastle"("1.51.10"))
 

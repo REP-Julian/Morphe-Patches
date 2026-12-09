@@ -136,7 +136,7 @@
 
 | Patch | Description | Default |
 | :--- | :--- | :---: |
-| **Overlay menu** | Adds the MORPHE floating overlay menu with 26 runtime toggles (Combat, Economy, Town, Utility) for Grow Castle. | `ON` |
+| **Overlay menu** | Adds the MORPHE floating overlay menu with 23 runtime toggles (Combat, Economy, Town, Utility) for Grow Castle. | `ON` |
 | **Remove ads** | Disables in-game ads by forcing `CanShowAd()` (`0x22196D4`) to return `false`. | `ON` |
 | **Unlock 120 FPS** | Unlocks 120 FPS rendering (`vSyncCount=0`, `targetFrameRate=120`) without altering game simulation speed. | `ON` |
 | **Spoof install source** | Spoofs `PackageManager.getInstallerPackageName` to return `com.android.vending` (Google Play Store), leaving Pairip untouched. | `ON` |
