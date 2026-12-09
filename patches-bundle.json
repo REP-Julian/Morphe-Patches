@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T02:05:33",
-  "description": "## [1.18.9](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.8...v1.18.9) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** remove non-working Free Auto Battle toggle from OverlayMenu ([162f855](https://github.com/REP-Julian/Morphe-Patches/commit/162f855201376c48f6c9f100d9ad6962899f666f))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.9/patches-1.18.9.mpp",
+  "created_at": "2026-12-09T10:18:56",
+  "description": "## [1.19.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.9...v1.19.0) (2026-12-09)\n\n### ✨ New Features\n\n* **growcastle:** compact slim overlay menu with collapsible telemetry ([712d345](https://github.com/REP-Julian/Morphe-Patches/commit/712d345760ead14c0984617d7419fa58c00dedbb))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.19.0/patches-1.19.0.mpp",
   "signature_download_url": "",
-  "version": "1.18.9"
+  "version": "1.19.0"
 }

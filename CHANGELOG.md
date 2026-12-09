@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.19.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.9...v1.19.0) (2026-12-09)
+
+### ✨ New Features
+
+* **growcastle:** compact slim overlay menu with collapsible telemetry ([712d345](https://github.com/REP-Julian/Morphe-Patches/commit/712d345760ead14c0984617d7419fa58c00dedbb))
+
 ## [1.18.9](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.8...v1.18.9) (2026-12-09)
 
 ### 🐛 Bug Fixes
