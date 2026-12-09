@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.17.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.3...v1.17.4) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** render real game app icon in HUD ring and widen RAM column spacing ([e88f1ee](https://github.com/REP-Julian/Morphe-Patches/commit/e88f1ee39b30124f18964d6f105e2b2134c22f07))
+
 ## [1.17.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.2...v1.17.3) (2026-12-09)
 
 ### 🐛 Bug Fixes
