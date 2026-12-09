@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.9](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.8...v1.18.9) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** remove non-working Free Auto Battle toggle from OverlayMenu ([162f855](https://github.com/REP-Julian/Morphe-Patches/commit/162f855201376c48f6c9f100d9ad6962899f666f))
+
 ## [1.18.8](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.7...v1.18.8) (2026-12-09)
 
 ### 🐛 Bug Fixes
