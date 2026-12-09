@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.18.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.1...v1.18.2) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** statically link libstdc++ in libmodmenu.so to fix missing libc++_shared.so crash ([e098d66](https://github.com/REP-Julian/Morphe-Patches/commit/e098d663d82264df29958f28689b9c7478c5fda1))
+
 ## [1.18.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.0...v1.18.1) (2026-12-09)
 
 ### 🐛 Bug Fixes

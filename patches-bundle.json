@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T01:12:07",
-  "description": "## [1.18.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.0...v1.18.1) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** inject growcastle/classes.dex, libmodmenu.so, and extractNativeLibs=true to prevent startup crash ([d7b0825](https://github.com/REP-Julian/Morphe-Patches/commit/d7b0825d549e2af9c6371042504edc8c435b3d33))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.1/patches-1.18.1.mpp",
+  "created_at": "2026-12-09T01:19:03",
+  "description": "## [1.18.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.1...v1.18.2) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** statically link libstdc++ in libmodmenu.so to fix missing libc++_shared.so crash ([e098d66](https://github.com/REP-Julian/Morphe-Patches/commit/e098d663d82264df29958f28689b9c7478c5fda1))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.18.2/patches-1.18.2.mpp",
   "signature_download_url": "",
-  "version": "1.18.1"
+  "version": "1.18.2"
 }
