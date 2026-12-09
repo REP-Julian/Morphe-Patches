@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T00:35:56",
-  "description": "## [1.17.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.1...v1.17.2) (2026-12-09)\n\n### 📦 Changes\n\n* **grow-castle:** mark Overlay menu experimental and default off ([c554941](https://github.com/REP-Julian/Morphe-Patches/commit/c554941c9f21e8f0f2a4a74e7a35bf4421f7f8a1))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.17.2/patches-1.17.2.mpp",
+  "created_at": "2026-12-09T00:47:10",
+  "description": "## [1.17.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.2...v1.17.3) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **grow-castle:** redesign MORPHE overlay HUD with live CPU/FPS/RAM/TEMP telemetry and landscape scroll ([cc98916](https://github.com/REP-Julian/Morphe-Patches/commit/cc989169b3cc0f389942123ad3126f0916c494d0))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.17.3/patches-1.17.3.mpp",
   "signature_download_url": "",
-  "version": "1.17.2"
+  "version": "1.17.3"
 }

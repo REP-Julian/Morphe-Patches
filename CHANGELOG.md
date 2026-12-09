@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.17.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.2...v1.17.3) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **grow-castle:** redesign MORPHE overlay HUD with live CPU/FPS/RAM/TEMP telemetry and landscape scroll ([cc98916](https://github.com/REP-Julian/Morphe-Patches/commit/cc989169b3cc0f389942123ad3126f0916c494d0))
+
 ## [1.17.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.17.1...v1.17.2) (2026-12-09)
 
 ### 📦 Changes
