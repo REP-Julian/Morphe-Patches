@@ -10,15 +10,24 @@ import java.security.MessageDigest
  */
 internal object XP142ExpMultiplierData {
     const val ENEMY_EXP = "assets/bin/Data/b88519e7b85074d4eb6b23781e4d9458"
+    const val ENEMY_EXP_29 = "assets/bin/Data/d5cc723a107364984b371cab0c4f14c9"
     const val KILL_LIMIT = "assets/bin/Data/36457843a12d047c09afa0c1e2da08a3"
+    const val KILL_LIMIT_29 = "assets/bin/Data/10f298a6db944456e9acf4f9fd764847"
     const val PLAYER_LEVEL = "assets/bin/Data/d0428534c78444419bab3f10d45f650b"
+    const val PLAYER_LEVEL_29 = "assets/bin/Data/790d4f935afe94ad49b9cf9f8bca86d9"
 
     private const val ENEMY_SHA256 =
         "33eef481fce46f41ad31db596d4f600d1338b03d4724bcc8ec1a40abf4b9c0ea"
+    private const val ENEMY_SHA256_29 =
+        "28611f7de7777f4b0e8ba5b2cfa5706acf667b0c6ea4c45d2faac148155270cb"
     private const val LIMIT_SHA256 =
         "f3fecdca205abe070b9b0d07ac72ab0fdd47a05d23d05ea1e8a2b6f6bd3a9820"
+    private const val LIMIT_SHA256_29 =
+        "d13bac8b5f10bc749a6648548b09030161d8d0b99bb61dbd88649298b03f027c"
     private const val PLAYER_SHA256 =
         "b84ed865158457ede08c3f9b4275fc058680e42b70a17af2983e6523d040cd8c"
+    private const val PLAYER_SHA256_29 =
+        "ddaa7423c3e38d3992d5e8216f9e251e8ffe2dbe25c7acfc36a464054e12f0b3"
 
     private val enemyExp = Regex("\"DropAccountExpAmount\":\"([0-9]+)\"")
     private val singleKillLimit = Regex("\"SingleKillExp_Limit\":\"([0-9]+)\"")
@@ -108,9 +117,16 @@ internal object XP142ExpMultiplierData {
 
     fun multiplyEnemyExp(input: ByteArray, multiplier: Int): ByteArray {
         require(multiplier in 1..100_000) { "EXP multiplier must be 1–100000" }
-        val asset = UnityTextAsset(input, "EnemyData_1084", ENEMY_SHA256)
+        val v29 = sha(input) == ENEMY_SHA256_29
+        val asset = UnityTextAsset(
+            input,
+            if (v29) "EnemyData_1097" else "EnemyData_1084",
+            if (v29) ENEMY_SHA256_29 else ENEMY_SHA256
+        )
         val rows = enemyExp.findAll(asset.text).toList()
-        check(rows.size == 246 && rows.count { it.groupValues[1] != "0" } == 169) {
+        val expectedRows = if (v29) 248 else 246
+        val expectedNonZero = if (v29) 171 else 169
+        check(rows.size == expectedRows && rows.count { it.groupValues[1] != "0" } == expectedNonZero) {
             "Unexpected enemy EXP reward table"
         }
         val text = enemyExp.replace(asset.text) { match ->
@@ -123,7 +139,12 @@ internal object XP142ExpMultiplierData {
     fun multiplyKillLimit(input: ByteArray, multiplier: Int, maxLevel: Int = 1500): ByteArray {
         require(maxLevel == 1500 || maxLevel == 2200) { "Max level must be 1500 or 2200" }
         require(multiplier in 1..100_000) { "EXP multiplier must be 1–100000" }
-        val asset = UnityTextAsset(input, "LevelUpData_Exp_116", LIMIT_SHA256)
+        val v29 = sha(input) == LIMIT_SHA256_29
+        val asset = UnityTextAsset(
+            input,
+            if (v29) "LevelUpData_Exp_118" else "LevelUpData_Exp_116",
+            if (v29) LIMIT_SHA256_29 else LIMIT_SHA256
+        )
         val rows = singleKillLimit.findAll(asset.text).toList()
         check(rows.size == 1500 && rows.all { it.groupValues[1].toLong() > 0L }) {
             "Unexpected per-kill EXP limit table"
@@ -156,17 +177,25 @@ internal object XP142ExpMultiplierData {
      * NOT developer-authored stats. Requires runtime testing.
      */
     fun extendPlayerLevel(input: ByteArray): ByteArray {
-        val asset = UnityTextAsset(input, "PlayerLevelData_76", PLAYER_SHA256)
+        val v29 = sha(input) == PLAYER_SHA256_29
+        val asset = UnityTextAsset(
+            input,
+            if (v29) "PlayerLevelData_77" else "PlayerLevelData_76",
+            if (v29) PLAYER_SHA256_29 else PLAYER_SHA256
+        )
         val row = Regex("\"Attack\":\"([0-9]+)\",\"Hp\":\"([0-9]+)\",\"id\":\"([0-9]+)\"")
         val rows = row.findAll(asset.text).toList()
-        check(rows.size == 61 && rows.last().groupValues[3] == "1500" &&
-            rows.last().groupValues[1] == "2633844" &&
-            rows.last().groupValues[2] == "27828689016") {
+        val expectedRows = if (v29) 169 else 61
+        val expectedAtk = if (v29) "479157" else "2633844"
+        val expectedHp = if (v29) "34719879057" else "27828689016"
+        check(rows.size == expectedRows && rows.last().groupValues[3] == "1500" &&
+            rows.last().groupValues[1] == expectedAtk &&
+            rows.last().groupValues[2] == expectedHp) {
             "Unsupported XP Hero PlayerLevelData progression"
         }
         check(asset.text.endsWith("]")) { "Malformed player stats JSON" }
-        val attack = 2633844L
-        val hp = 27828689016L
+        val attack = expectedAtk.toLong()
+        val hp = expectedHp.toLong()
         val extra = (1..7).joinToString("") { k ->
             val level = 1500 + k * 100
             val scale = 1L shl k

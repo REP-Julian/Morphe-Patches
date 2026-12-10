@@ -14,8 +14,11 @@ import java.security.MessageDigest
  */
 internal object XP143PartySkillCostEditor {
     const val ASSET = "assets/bin/Data/365a96aad1e884bcdb51af6b97b61396"
+    const val ASSET_29 = "assets/bin/Data/02d1c4a33cbc54e409000c492bd031d5"
     private const val ORIGINAL_SHA256 =
         "d2779d5012a331585d38c43a9f8df2717e5c4a85d14b55c0a86547444dce7f95"
+    private const val ORIGINAL_SHA256_29 =
+        "81292f4918d7601553bc225619ae27ccef016684bfd1c65c8f346765ad17f4bd"
 
     private val costField = Regex("""("cost_amount_[123]":")([0-9]+)(")""")
     private val partySkillId = Regex("""("party_skill_id":")([1-6])(")""")
@@ -23,12 +26,13 @@ internal object XP143PartySkillCostEditor {
     fun freeEnhancements(input: ByteArray): ByteArray {
         val sha = MessageDigest.getInstance("SHA-256").digest(input)
             .joinToString("") { "%02x".format(it) }
-        require(sha == ORIGINAL_SHA256) {
-            "Unsupported XP Hero 27.0.0 PartySkillLevelData_8 asset"
+        val v29 = sha == ORIGINAL_SHA256_29
+        require(v29 || sha == ORIGINAL_SHA256) {
+            "Unsupported XP Hero PartySkillLevelData asset"
         }
 
         val source = String(input, Charsets.ISO_8859_1)
-        check("PartySkillLevelData_8" in source) {
+        check((if (v29) "PartySkillLevelData_13" else "PartySkillLevelData_8") in source) {
             "Unexpected XP Hero party skill table"
         }
 
@@ -38,7 +42,8 @@ internal object XP143PartySkillCostEditor {
         }
 
         val prices = costField.findAll(source).toList()
-        check(prices.size == 180 && prices.count { it.groupValues[2] != "0" } == 174) {
+        val expectedNonZero = if (v29) 58 else 174
+        check(prices.size == 180 && prices.count { it.groupValues[2] != "0" } == expectedNonZero) {
             "Unexpected XP Hero party skill enhancement cost fields"
         }
 
@@ -70,7 +75,8 @@ val xp143FreePartySkillEnhancements = rawResourcePatch(
     compatibleWith(XP_HERO_27)
 
     execute {
-        val file = get(XP143PartySkillCostEditor.ASSET)
+        val v29 = get(XP143PartySkillCostEditor.ASSET_29)
+        val file = if (v29.isFile) v29 else get(XP143PartySkillCostEditor.ASSET)
         val edited = XP143PartySkillCostEditor.freeEnhancements(file.readBytes())
         file.writeBytes(edited)
     }

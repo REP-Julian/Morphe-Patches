@@ -42,10 +42,12 @@ val xpHeroFreeTickets400 = rawResourcePatch(
     execute {
         // Select the verified Unity TextAsset files for XP Hero 27.0.0.
         // Keep the 26.2.0 names and existing field matching code unchanged.
+        val remote29 = get(XP134TicketEditor.REMOTE_29)
         val remote272 = get(XP134TicketEditor.REMOTE_27_2)
         val remote27 = get(XP134TicketEditor.REMOTE_27)
         val pvp27 = get(XP134TicketEditor.PVP_27)
         val remote = when {
+            remote29.isFile -> remote29
             remote272.isFile -> remote272
             remote27.isFile -> remote27
             else -> get(XP134TicketEditor.REMOTE)

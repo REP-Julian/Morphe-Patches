@@ -11,23 +11,28 @@ import java.security.MessageDigest
 private object XP138Heroes {
     const val HERO_DATA = "assets/bin/Data/ac161aa51303a4fce8138bf3242d0920"
     const val HERO_DATA_27 = "assets/bin/Data/6ee8d550509fc420fa99cd817379de6f"
+    const val HERO_DATA_29 = "assets/bin/Data/e1de40355e1b6406aaf7323be7a0b3fe"
     const val HERO_STAR = "assets/bin/Data/02ce5273e9c794059afe2ada0670d172"
     const val HERO_STAR_27 = "assets/bin/Data/ad2670771b384455ebef2391d9ec5592"
     const val HERO_STAR_27_2 = "assets/bin/Data/2ede4b2afa6744863b5c68a80eaa98a4"
+    const val HERO_STAR_29 = "assets/bin/Data/6f966f0046204416e94f3bf9bac46dbd"
 
     private const val HERO_DATA_SHA = "ff5d1c8e995e8169b643227d7e87a202910dc81c8e141d12ca0d8c0488018408"
     private const val HERO_DATA_SHA_27 = "98c3b1475724db40dce90f2c22bc08c9c2f46af95cb17d682c3b4ebfea6537d3"
+    private const val HERO_DATA_SHA_29 = "ce113c579c6f36f04225153b053ae623428d03c98045cfbf33901217f1db540c"
     private const val HERO_STAR_SHA = "818570c2ec087bab93583352fbe6e6ff9dd859b5f06cd14b9d1995842467df87"
     private const val HERO_STAR_SHA_27 = "4ad3a365ac10ec3ae2314f0c089ba5803bb4a4fb1265c8eb868be765987f90e1"
     private const val HERO_STAR_SHA_27_2 = "b35d09c60a891cd1cae20514e20b8bed401514508cdd4c2f8ccabacb62855e33"
+    private const val HERO_STAR_SHA_29 = "ec26100e82df65999ba6df8898a873314ec27344c699aa8a74152796d6bd69af"
 
     private fun digest(input: ByteArray): String = MessageDigest.getInstance("SHA-256")
         .digest(input).joinToString("") { "%02x".format(it) }
 
     fun unlockAllHeroes(input: ByteArray): ByteArray {
         val sha = digest(input)
+        val v29 = sha == HERO_DATA_SHA_29
         val v27 = sha == HERO_DATA_SHA_27
-        require(v27 || sha == HERO_DATA_SHA) {
+        require(v29 || v27 || sha == HERO_DATA_SHA) {
             "Unsupported XP Hero CostumeData"
         }
         val source = String(input, Charsets.ISO_8859_1)
@@ -35,7 +40,11 @@ private object XP138Heroes {
         // original digit width so Unity resource offsets/file length stay intact.
         val requiredPieces = Regex("""("UnlockRequiredPieces":")([0-9]+)(")""")
         val matches = requiredPieces.findAll(source).toList()
-        val expectedHeroes = if (v27) 26 else 24
+        val expectedHeroes = when {
+            v29 -> 28
+            v27 -> 26
+            else -> 24
+        }
         check(matches.size == expectedHeroes) {
             "Expected $expectedHeroes hero unlock requirements; found ${matches.size}"
         }
@@ -53,11 +62,17 @@ private object XP138Heroes {
 
     fun freeStarUpgrades(input: ByteArray): ByteArray {
         val sha = digest(input)
+        val v29 = sha == HERO_STAR_SHA_29
         val v27 = sha == HERO_STAR_SHA_27 || sha == HERO_STAR_SHA_27_2
-        require(v27 || sha == HERO_STAR_SHA) { "Unsupported XP Hero CostumeStarGradeOptionData" }
+        require(v29 || v27 || sha == HERO_STAR_SHA) { "Unsupported XP Hero CostumeStarGradeOptionData" }
         val text = String(input, Charsets.ISO_8859_1)
         val price = Regex("""("Cost1_Amount":")([0-9]+)(")""")
-        check(price.findAll(text).count() == (if (v27) 156 else 144)) {
+        val expectedStars = when {
+            v29 -> 168
+            v27 -> 156
+            else -> 144
+        }
+        check(price.findAll(text).count() == expectedStars) {
             "Unexpected hero star upgrade data"
         }
         val edited = price.replace(text) { match ->
@@ -80,8 +95,13 @@ val xp138UnlockAllHeroes = rawResourcePatch(
 ) {
     compatibleWith(XP_HERO)
     execute {
+        val heroData29 = get(XP138Heroes.HERO_DATA_29)
         val heroData27 = get(XP138Heroes.HERO_DATA_27)
-        val heroFile = if (heroData27.isFile) heroData27 else get(XP138Heroes.HERO_DATA)
+        val heroFile = when {
+            heroData29.isFile -> heroData29
+            heroData27.isFile -> heroData27
+            else -> get(XP138Heroes.HERO_DATA)
+        }
         val arm64 = get(XP135NativeEditor.ARM64)
         val native = if (arm64.isFile) arm64 else get(XP135NativeEditor.ARM32)
         // Validate the original asset and native game logic before changing
@@ -106,9 +126,11 @@ val xp138FreeHeroStarUpgrades = rawResourcePatch(
 ) {
     compatibleWith(XP_HERO)
     execute {
+        val v29Star = get(XP138Heroes.HERO_STAR_29)
         val v272Star = get(XP138Heroes.HERO_STAR_27_2)
         val v27Star = get(XP138Heroes.HERO_STAR_27)
         val starFile = when {
+            v29Star.isFile -> v29Star
             v272Star.isFile -> v272Star
             v27Star.isFile -> v27Star
             else -> get(XP138Heroes.HERO_STAR)
