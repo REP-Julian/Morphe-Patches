@@ -1,5 +1,7 @@
 # Changelog
 
+## [1.21.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.21.0...v1.21.1) (2026-12-10)
+
 ## [1.18.8](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.7...v1.18.8) (2026-12-09)
 
 ### 🐛 Bug Fixes
