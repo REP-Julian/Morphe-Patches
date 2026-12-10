@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-10T15:44:56",
-  "description": "## [1.25.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.24.1...v1.25.0) (2026-12-10)",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.25.0/patches-1.25.0.mpp",
+  "created_at": "2026-12-10T15:54:03",
+  "description": "## [1.25.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.0...v1.25.1) (2026-12-10)\n\n### 🐛 Bug Fixes\n\n* **ci:** parse all AppTarget versions in sync_readme.py ([f14a7f5](https://github.com/REP-Julian/Morphe-Patches/commit/f14a7f5d59eea5148927985c87d21140f824d1e8))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.25.1/patches-1.25.1.mpp",
   "signature_download_url": "",
-  "version": "1.25.0"
+  "version": "1.25.1"
 }

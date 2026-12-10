@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.25.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.0...v1.25.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **ci:** parse all AppTarget versions in sync_readme.py ([f14a7f5](https://github.com/REP-Julian/Morphe-Patches/commit/f14a7f5d59eea5148927985c87d21140f824d1e8))
+
 ## [1.25.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.24.1...v1.25.0) (2026-12-10)
 
 ## [1.23.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.23.0...v1.23.1) (2026-12-10)
