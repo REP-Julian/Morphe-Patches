@@ -44,10 +44,8 @@ def get_app_versions() -> dict[str, str]:
 
     formatted: dict[str, str] = {}
     for app_name, versions in apps.items():
-        if len(versions) == 1:
-            formatted[app_name] = f"v{versions[0]}"
-        else:
-            formatted[app_name] = f"v{versions[0]} – v{versions[-1]}"
+        latest = max(versions, key=lambda v: tuple(int(x) for x in re.findall(r"\d+", v)))
+        formatted[app_name] = f"v{latest}"
     return formatted
 
 
