@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.23.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.23.0...v1.23.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **xp-hero:** port all asset hashes, SHA-256 checks, and ARM64 IL2CPP offsets to v29.0.0 ([a5bf5f9](https://github.com/REP-Julian/Morphe-Patches/commit/a5bf5f9c4f2aba4fb0373aa522e005d031514aa7))
+
 ## [1.23.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.22.1...v1.23.0) (2026-12-10)
 
 ### ✨ New Features
