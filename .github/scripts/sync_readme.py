@@ -23,7 +23,7 @@ def get_bundle_version() -> str:
 def get_app_versions() -> dict[str, str]:
     """Parse Compatibility(name = "...", ..., targets = listOf(...)) from Kotlin patch files."""
     compat_re = re.compile(
-        r'Compatibility\s*\(\s*name\s*=\s*"([^"]+)"(.*?)\)',
+        r'Compatibility\s*\(\s*name\s*=\s*"([^"]+)".*?targets\s*=\s*listOf\s*\((.*?)\)\s*,?\s*\)',
         re.DOTALL,
     )
     target_re = re.compile(r'AppTarget\s*\(\s*version\s*=\s*"([^"]+)"')
