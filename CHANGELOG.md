@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.23.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.22.1...v1.23.0) (2026-12-10)
+
+### ✨ New Features
+
+* **xp-hero:** add XP Hero v29.0.0 patches under app.morphe.patches.xphero ([df2e50d](https://github.com/REP-Julian/Morphe-Patches/commit/df2e50d66009e515da3a01373d9b6524229b2a0e))
+
 ## [1.22.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.22.0...v1.22.1) (2026-12-10)
 
 ### 📦 Changes
