@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T12:16:06",
-  "description": "## [1.20.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.20.1...v1.20.2) (2026-12-09)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** enable supportsPictureInPicture in AndroidManifest.xml ([0460e4e](https://github.com/REP-Julian/Morphe-Patches/commit/0460e4e4e849fe0be9fefad3ef96e4b9aebdbe3e))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.20.2/patches-1.20.2.mpp",
+  "created_at": "2026-12-10T02:10:00",
+  "description": "## [1.20.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.20.2...v1.20.3) (2026-12-10)\n\n### ✨ Updates\n\n* **lastextract:** update offsets and target to v0.0.47",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.20.3/patches-1.20.3.mpp",
   "signature_download_url": "",
-  "version": "1.20.2"
+  "version": "1.20.3"
 }
