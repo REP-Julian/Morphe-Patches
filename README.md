@@ -47,6 +47,17 @@
       <sub>4 patches</sub>
     </td>
     <td align="center" width="180">
+      <a href="PATCHES.md#xp-hero">
+        <img src=".github/icons/xp-hero.svg" width="76" height="76" alt="XP Hero"/>
+      </a>
+      <br/>
+      <a href="PATCHES.md#xp-hero"><b>XP Hero</b></a>
+      <br/>
+      <sub><code>v26.2 – v29.0</code> · XAPK</sub>
+      <br/>
+      <sub>15 patches</sub>
+    </td>
+    <td align="center" width="180">
       <a href="PATCHES.md#undead-slayer">
         <img src=".github/icons/undead-slayer.svg" width="76" height="76" alt="Undead Slayer"/>
       </a>
