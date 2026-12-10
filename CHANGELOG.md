@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.22.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.22.0...v1.22.1) (2026-12-10)
+
+### 📦 Changes
+
+* remove lopikss/patches (XP Hero) from repository ([4774cd9](https://github.com/REP-Julian/Morphe-Patches/commit/4774cd9b47605292eefe405c210001819b6cd45b))
+
 ## [1.21.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.21.1...v1.21.2) (2026-12-10)
 
 ## [1.18.8](https://github.com/REP-Julian/Morphe-Patches/compare/v1.18.7...v1.18.8) (2026-12-09)
