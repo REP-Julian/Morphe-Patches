@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.25.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.1...v1.25.2) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **ci:** show only latest app version in README ([c143e16](https://github.com/REP-Julian/Morphe-Patches/commit/c143e1646601abf975f32608aaa151a33a74f4a9))
+
 ## [1.25.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.0...v1.25.1) (2026-12-10)
 
 ### 🐛 Bug Fixes
