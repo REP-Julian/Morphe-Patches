@@ -53,7 +53,7 @@
       <br/>
       <a href="PATCHES.md#xp-hero"><b>XP Hero</b></a>
       <br/>
-      <sub><code>v26.2 – v29.0</code> · XAPK</sub>
+      <sub><code>v29.0.0</code> · XAPK</sub>
       <br/>
       <sub>15 patches</sub>
     </td>
