@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.21.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.20.3...v1.21.0) (2026-12-10)
+
+### ✨ New Features
+
+* **lastextract:** update offsets and target to v0.0.47 ([84765bd](https://github.com/REP-Julian/Morphe-Patches/commit/84765bd699b6815764891a81b9bc20570c005897))
+
 ## [1.20.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.20.1...v1.20.2) (2026-12-09)
 
 ### 🐛 Bug Fixes
