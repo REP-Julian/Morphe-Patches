@@ -9,7 +9,7 @@ val overlayMenuPatch = bytecodePatch(
     description = "Experimental: adds the MORPHE floating overlay menu with 23 runtime toggles for GrowCastle.",
     default = false,
 ) {
-    compatibleWith("com.raongames.growcastle"("1.51.10"))
+    compatibleWith("com.raongames.growcastle"("1.51.11"))
     dependsOn(growCastleExtractNativeLibsPatch, growCastleNativeLibPatch)
     extendWith("growcastle/classes.dex")
 
