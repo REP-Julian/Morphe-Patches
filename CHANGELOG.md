@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.29.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.28.1...v1.29.0) (2026-12-11)
+
+### ✨ New Features
+
+* **growcastle:** fix v1.51.11 offsets, add Anti-Ban, Auto-Rotate HWID, Log, and reorder menu ([576a592](https://github.com/REP-Julian/Morphe-Patches/commit/576a59221f1094851947aee32c6b9f1818fdfc6f))
+
 ## [1.28.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.28.0...v1.28.1) (2026-12-11)
 
 ### 🐛 Bug Fixes
