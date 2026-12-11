@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.26.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.2...v1.26.0) (2026-12-11)
+
+### ✨ New Features
+
+* **growcastle:** add Auto Wave Skip 30 module ([ec81c2d](https://github.com/REP-Julian/Morphe-Patches/commit/ec81c2de62cf2fa4917fbffe1baad1652da4df83))
+
 ## [1.25.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.1...v1.25.2) (2026-12-10)
 
 ### 🐛 Bug Fixes

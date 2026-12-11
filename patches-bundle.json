@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-10T15:57:05",
-  "description": "## [1.25.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.1...v1.25.2) (2026-12-10)\n\n### 🐛 Bug Fixes\n\n* **ci:** show only latest app version in README ([c143e16](https://github.com/REP-Julian/Morphe-Patches/commit/c143e1646601abf975f32608aaa151a33a74f4a9))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.25.2/patches-1.25.2.mpp",
+  "created_at": "2026-12-11T09:29:11",
+  "description": "## [1.26.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.2...v1.26.0) (2026-12-11)\n\n### ✨ New Features\n\n* **growcastle:** add Auto Wave Skip 30 module ([ec81c2d](https://github.com/REP-Julian/Morphe-Patches/commit/ec81c2de62cf2fa4917fbffe1baad1652da4df83))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.26.0/patches-1.26.0.mpp",
   "signature_download_url": "",
-  "version": "1.25.2"
+  "version": "1.26.0"
 }
