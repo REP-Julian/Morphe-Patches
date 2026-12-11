@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.26.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.26.0...v1.26.1) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** static-link libstdc++ in libmodmenu.so ([d092cde](https://github.com/REP-Julian/Morphe-Patches/commit/d092cdeb79e55045bbaca6c08eb9873163337dd0))
+
 ## [1.26.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.25.2...v1.26.0) (2026-12-11)
 
 ### ✨ New Features
