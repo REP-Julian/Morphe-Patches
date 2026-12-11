@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.27.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.26.1...v1.27.0) (2026-12-11)
+
+### ✨ New Features
+
+* **growcastle:** update Auto Wave Skip 30 offset for v1.51.11 ([5b18681](https://github.com/REP-Julian/Morphe-Patches/commit/5b18681b645a0143a623c1d1337d9f236236f5ca))
+
 ## [1.26.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.26.0...v1.26.1) (2026-12-11)
 
 ### 🐛 Bug Fixes
