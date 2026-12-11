@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.28.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.27.0...v1.28.0) (2026-12-11)
+
+### ✨ New Features
+
+* **growcastle:** bump compatibleWith version to 1.51.11 ([e3fa326](https://github.com/REP-Julian/Morphe-Patches/commit/e3fa32646e6852acc83b81b6b38fc926303b4593))
+
 ## [1.27.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.26.1...v1.27.0) (2026-12-11)
 
 ### ✨ New Features
