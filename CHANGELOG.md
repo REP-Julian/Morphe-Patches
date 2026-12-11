@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.28.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.28.0...v1.28.1) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** update all PatchSite offsets for v1.51.11 ([6c4e4cd](https://github.com/REP-Julian/Morphe-Patches/commit/6c4e4cd106019c7f786c916f3130f7591687e217))
+
 ## [1.28.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.27.0...v1.28.0) (2026-12-11)
 
 ### ✨ New Features
