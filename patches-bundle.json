@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-13T12:23:34",
-  "description": "## [1.32.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.32.0...v1.32.1) (2026-12-13)\n\n### 🐛 Bug Fixes\n\n* **xp-hero:** restore XP135NativeEditor.kt from 118c808 ([7fda146](https://github.com/REP-Julian/Morphe-Patches/commit/7fda146286b91d2ce4c53bf514cc109988e5ca0f))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.32.1/patches-1.32.1.mpp",
+  "created_at": "2026-12-13T12:37:18",
+  "description": "## [1.33.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.32.1...v1.33.0) (2026-12-13)\n\n### ✨ New Features\n\n* **xp-hero:** add Disable PairIP license check, Spoof install source, and Spoof signature patches",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.33.0/patches-1.33.0.mpp",
   "signature_download_url": "",
-  "version": "1.32.1"
+  "version": "1.33.0"
 }
