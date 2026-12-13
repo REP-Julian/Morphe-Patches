@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.34.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.33.0...v1.34.0) (2026-12-13)
+
+### ✨ New Features
+
+* **growcastle:** add Offline Mode toggle and network gate ([632d56d](https://github.com/REP-Julian/Morphe-Patches/commit/632d56da23c53ba07518e4437a648ccc3978863a))
+
 ## [1.32.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.32.0...v1.32.1) (2026-12-13)
 
 ### 🐛 Bug Fixes
