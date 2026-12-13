@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.31.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.30.0...v1.31.0) (2026-12-13)
+
+### ✨ New Features
+
+* **growcastle:** add Unknown Contract 150 (locked under Safe Online Mode) ([12a3b3f](https://github.com/REP-Julian/Morphe-Patches/commit/12a3b3f78cc8f72f88d44d9245cd92f6105060ad))
+
 ## [1.30.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.29.0...v1.30.0) (2026-12-13)
 
 ### ✨ New Features
