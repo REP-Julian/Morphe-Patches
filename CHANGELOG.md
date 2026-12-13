@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.35.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.34.1...v1.35.0) (2026-12-13)
+
+### ✨ New Features
+
+* **growcastle:** add Stream Proof (FLAG_SECURE) toggle in Utility ([2c607f2](https://github.com/REP-Julian/Morphe-Patches/commit/2c607f2606cd373b0c972adb350f4b69774d1913))
+
 ## [1.34.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.34.0...v1.34.1) (2026-12-13)
 
 ### 🐛 Bug Fixes
