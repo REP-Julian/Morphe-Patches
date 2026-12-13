@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.34.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.34.0...v1.34.1) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** block send/sendmsg and runtime libs in Offline Mode ([4bcd584](https://github.com/REP-Julian/Morphe-Patches/commit/4bcd584a4d77b317bf0648151a3e88aa0b7a1b9c))
+
 ## [1.34.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.33.0...v1.34.0) (2026-12-13)
 
 ### ✨ New Features
