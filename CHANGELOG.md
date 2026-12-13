@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.32.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.32.0...v1.32.1) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **xp-hero:** restore XP135NativeEditor.kt from 118c808 ([7fda146](https://github.com/REP-Julian/Morphe-Patches/commit/7fda146286b91d2ce4c53bf514cc109988e5ca0f))
+
 ## [1.31.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.31.0...v1.31.1) (2026-12-13)
 
 ### 🐛 Bug Fixes

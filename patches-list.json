@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.31.1",
+  "version": "1.32.1",
   "patches": [
     {
       "name": "Last Extract | Fix Return-to-Base & Sweep Crash",
@@ -1562,6 +1562,102 @@
           "values": null
         }
       ]
+    },
+    {
+      "name": "XP Hero | Spoof install source",
+      "description": "Spoofs PackageManager and InstallSourceInfo installer getters to return com.android.vending (excluding com.pairip).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "io.supercent.weaponrpg",
+          "name": "XP Hero",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#F5A623",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "29.0.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "27.2.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "27.0.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.2.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "XP Hero | Spoof signature",
+      "description": "Spoofs Signature.toCharsString() calls to return the original XP Hero Play Store certificate (SHA-1: 00b047aa6101e1153b821759677aa7362aeffb74).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "io.supercent.weaponrpg",
+          "name": "XP Hero",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#F5A623",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "29.0.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "27.2.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "27.0.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.2.0",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
     },
     {
       "name": "XP Hero | Unlock All Heroes (FREE)",
