@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.35.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.35.1...v1.35.2) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** default Stream Proof OFF and auto-hide on screen share ([064ba7a](https://github.com/REP-Julian/Morphe-Patches/commit/064ba7a966b367b7cfd4dd9045a570879de8c9f8))
+
 ## [1.35.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.35.0...v1.35.1) (2026-12-13)
 
 ### 🐛 Bug Fixes
