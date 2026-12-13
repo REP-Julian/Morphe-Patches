@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.31.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.31.0...v1.31.1) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** populate UnknownContract slot 8001 and lock setter in Unknown Contract 150 ([a43b8c6](https://github.com/REP-Julian/Morphe-Patches/commit/a43b8c679e21861d7425f015eecde0491c7e9e0b))
+
 ## [1.31.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.30.0...v1.31.0) (2026-12-13)
 
 ### ✨ New Features
