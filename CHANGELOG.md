@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.35.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.35.0...v1.35.1) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** hide Stream Proof pill with alpha 0 instead of FLAG_SECURE ([1725d67](https://github.com/REP-Julian/Morphe-Patches/commit/1725d67e78d81753fb694e88cc4e92ddb4e93ee0))
+
 ## [1.35.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.34.1...v1.35.0) (2026-12-13)
 
 ### ✨ New Features
