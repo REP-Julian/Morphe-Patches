@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.30.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.29.0...v1.30.0) (2026-12-13)
+
+### ✨ New Features
+
+* **growcastle:** add Auto-Solve Quiz (Quiz Brain) and link Safe Online Mode locks ([3223987](https://github.com/REP-Julian/Morphe-Patches/commit/3223987b4293e1b5d2b7a4091917c3950fb0775e))
+
 ## [1.29.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.28.1...v1.29.0) (2026-12-11)
 
 ### ✨ New Features
