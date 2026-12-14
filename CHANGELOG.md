@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.41.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.41.0...v1.41.1) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** use ceiling + stack risk math and remove false Anti-Ban penalty ([f8c37b8](https://github.com/REP-Julian/Morphe-Patches/commit/f8c37b88cb90ec4fbf7b547de8edc94c7fcbab1f))
+
 ## [1.41.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.2...v1.41.0) (2026-12-14)
 
 ### ✨ New Features
