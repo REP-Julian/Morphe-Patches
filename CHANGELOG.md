@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.39.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.1...v1.39.2) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** add mutex, timestamps, and readable names to modmenu log ([d4f159b](https://github.com/REP-Julian/Morphe-Patches/commit/d4f159bdec1b879a50aa8ae8aa6d9dbd59ebf2eb))
+
 ## [1.39.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.0...v1.39.1) (2026-12-14)
 
 ### 🐛 Bug Fixes

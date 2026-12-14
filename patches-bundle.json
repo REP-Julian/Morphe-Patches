@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T08:26:33",
-  "description": "## [1.39.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.0...v1.39.1) (2026-12-14)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** deduplicate patch logs and log inline hook + Dark Crystal hits ([3c94682](https://github.com/REP-Julian/Morphe-Patches/commit/3c94682a3c4addc094f0f3322ca9e1cc79d05ccd))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.39.1/patches-1.39.1.mpp",
+  "created_at": "2026-12-14T08:31:39",
+  "description": "## [1.39.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.1...v1.39.2) (2026-12-14)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** add mutex, timestamps, and readable names to modmenu log ([d4f159b](https://github.com/REP-Julian/Morphe-Patches/commit/d4f159bdec1b879a50aa8ae8aa6d9dbd59ebf2eb))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.39.2/patches-1.39.2.mpp",
   "signature_download_url": "",
-  "version": "1.39.1"
+  "version": "1.39.2"
 }
