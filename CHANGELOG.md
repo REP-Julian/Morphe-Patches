@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.36.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.35.2...v1.36.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** add MacroDetector shield to Anti-Ban ([994deeb](https://github.com/REP-Julian/Morphe-Patches/commit/994deeb24a007e6c679711a158e0ca92ae855af2))
+
 ## [1.35.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.35.1...v1.35.2) (2026-12-13)
 
 ### 🐛 Bug Fixes
