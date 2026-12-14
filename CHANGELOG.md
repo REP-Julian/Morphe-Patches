@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.46.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.1...v1.46.2) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** hook active Colony, SpellUpdater, UnitObject.get_Damage, and log hits ([e760700](https://github.com/REP-Julian/Morphe-Patches/commit/e760700f6d8832c8abe219ee002417a911798a1d))
+
 ## [1.46.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.0...v1.46.1) (2026-12-14)
 
 ### 🐛 Bug Fixes
