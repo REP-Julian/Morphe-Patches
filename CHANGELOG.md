@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.37.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.36.1...v1.37.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** make Crit DMG, Bonus Gold, Crit Gold, Bonus XP stackable ([7348303](https://github.com/REP-Julian/Morphe-Patches/commit/7348303e309c6e1825c1177b1023f0311d416a1c))
+
 ## [1.36.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.36.0...v1.36.1) (2026-12-14)
 
 ### 🐛 Bug Fixes
