@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.41.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.41.1...v1.41.2) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** cap multi-mod stack penalty so low-risk mods don't tank score ([0c70c7e](https://github.com/REP-Julian/Morphe-Patches/commit/0c70c7ed7d3da81e565b2a644f5a703dc3de5ed5))
+
 ## [1.41.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.41.0...v1.41.1) (2026-12-14)
 
 ### 🐛 Bug Fixes
