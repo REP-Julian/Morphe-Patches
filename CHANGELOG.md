@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.47.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.4...v1.47.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** replace Hero Atk Speed with Hero DMG 2X (GetMoreDamage) ([b0b0a6c](https://github.com/REP-Julian/Morphe-Patches/commit/b0b0a6cebfefd979856721efcdb207dbdb6e1252))
+
 ## [1.46.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.3...v1.46.4) (2026-12-14)
 
 ### 🐛 Bug Fixes
