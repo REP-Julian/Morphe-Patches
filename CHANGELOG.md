@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.44.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.43.0...v1.44.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** upgrade all mods to 70%+ safe (50% discounts, 2x worker/contract, paced wave skip 10) ([0defe40](https://github.com/REP-Julian/Morphe-Patches/commit/0defe40ae43e0dfae064bc2a111e9e7982cb64f9))
+
 ## [1.43.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.42.1...v1.43.0) (2026-12-14)
 
 ### ✨ New Features
