@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.39.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.2...v1.39.3) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** fix Auto Wave Skip 10 offset (0x40) and add Auto Wave Skip 20 ([62cbff9](https://github.com/REP-Julian/Morphe-Patches/commit/62cbff98d004ede97f73a3af1babcb185fce8861))
+
 ## [1.39.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.1...v1.39.2) (2026-12-14)
 
 ### 🐛 Bug Fixes
