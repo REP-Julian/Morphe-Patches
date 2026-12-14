@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.49.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.49.0...v1.49.1) (2026-12-14)
+
+### 📦 Changes
+
+* **xp-hero:** remove old 26.2.0, 27.0.0, 27.2.0 targets ([f429a49](https://github.com/REP-Julian/Morphe-Patches/commit/f429a49ee1cbcee20e98c8f8e6f315bd2fd84eb5))
+
 ## [1.49.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.48.0...v1.49.0) (2026-12-14)
 
 ### ✨ New Features
