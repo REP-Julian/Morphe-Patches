@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.46.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.2...v1.46.3) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** remove unused Treasure XP & Hell Archer DMG toggles ([3a365eb](https://github.com/REP-Julian/Morphe-Patches/commit/3a365ebfb0bce6291db687eb8391045e2420b8c0))
+
 ## [1.46.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.1...v1.46.2) (2026-12-14)
 
 ### 🐛 Bug Fixes
