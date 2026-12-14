@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.42.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.42.0...v1.42.1) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** calculate Mod Risk Calculator as sum/count average of active gameplay mods ([d982c33](https://github.com/REP-Julian/Morphe-Patches/commit/d982c33e8280a7801bdf11156131293c0ce4ece6))
+
 ## [1.42.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.41.2...v1.42.0) (2026-12-14)
 
 ### ✨ New Features
