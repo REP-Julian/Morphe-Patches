@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.46.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.0...v1.46.1) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** cover all Gold & Crystal spend paths for 50% discounts ([498ad45](https://github.com/REP-Julian/Morphe-Patches/commit/498ad456801f3b5190e6b2d1774bd9d837dc7370))
+
 ## [1.46.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.45.0...v1.46.0) (2026-12-14)
 
 ### ✨ New Features
