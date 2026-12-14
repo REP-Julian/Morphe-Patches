@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.39.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.0...v1.39.1) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** deduplicate patch logs and log inline hook + Dark Crystal hits ([3c94682](https://github.com/REP-Julian/Morphe-Patches/commit/3c94682a3c4addc094f0f3322ca9e1cc79d05ccd))
+
 ## [1.39.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.38.0...v1.39.0) (2026-12-14)
 
 ### ✨ New Features
