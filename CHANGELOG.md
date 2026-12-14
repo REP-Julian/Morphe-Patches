@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.38.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.37.1...v1.38.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** add Auto Wave Skip 10 toggle ([3dd003c](https://github.com/REP-Julian/Morphe-Patches/commit/3dd003cff76532e633111325360dba407820f759))
+
 ## [1.37.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.37.0...v1.37.1) (2026-12-14)
 
 ### 🐛 Bug Fixes
