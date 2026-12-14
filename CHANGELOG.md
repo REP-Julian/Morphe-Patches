@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.46.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.45.0...v1.46.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** update Bonus Gold 5X, Crit Gold 10X, and Bonus XP 3X ([b18a202](https://github.com/REP-Julian/Morphe-Patches/commit/b18a202c4c370cc48edded00d14091f2160ad26e))
+
 ## [1.45.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.44.0...v1.45.0) (2026-12-14)
 
 ### ✨ New Features

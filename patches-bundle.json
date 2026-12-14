@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T12:40:09",
-  "description": "## [1.45.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.44.0...v1.45.0) (2026-12-14)\n\n### ✨ New Features\n\n* **growcastle:** add 10 safe (72-100%) mods across combat, economy, town, utility ([f4481b9](https://github.com/REP-Julian/Morphe-Patches/commit/f4481b9e4c564775fbfaf15825785019615625a1))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.45.0/patches-1.45.0.mpp",
+  "created_at": "2026-12-14T12:50:37",
+  "description": "## [1.46.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.45.0...v1.46.0) (2026-12-14)\n\n### ✨ New Features\n\n* **growcastle:** update Bonus Gold 5X, Crit Gold 10X, and Bonus XP 3X ([b18a202](https://github.com/REP-Julian/Morphe-Patches/commit/b18a202c4c370cc48edded00d14091f2160ad26e))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.46.0/patches-1.46.0.mpp",
   "signature_download_url": "",
-  "version": "1.45.0"
+  "version": "1.46.0"
 }
