@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.40.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.3...v1.40.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** add Free Auto Battle (Gold Mode) toggle ([e2773b5](https://github.com/REP-Julian/Morphe-Patches/commit/e2773b5cf17771d75ce0426de0f7d420e7c8534f))
+
 ## [1.39.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.2...v1.39.3) (2026-12-14)
 
 ### 🐛 Bug Fixes
