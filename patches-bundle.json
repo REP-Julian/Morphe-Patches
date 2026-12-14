@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T09:14:11",
-  "description": "## [1.40.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.3...v1.40.0) (2026-12-14)\n\n### ✨ New Features\n\n* **growcastle:** add Free Auto Battle (Gold Mode) toggle ([e2773b5](https://github.com/REP-Julian/Morphe-Patches/commit/e2773b5cf17771d75ce0426de0f7d420e7c8534f))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.40.0/patches-1.40.0.mpp",
+  "created_at": "2026-12-14T09:26:21",
+  "description": "## [1.40.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.0...v1.40.1) (2026-12-14)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** keep HWID spoof OFF by default on startup ([d9c2626](https://github.com/REP-Julian/Morphe-Patches/commit/d9c2626283341b7870c8772fec3926cf91647d7d))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.40.1/patches-1.40.1.mpp",
   "signature_download_url": "",
-  "version": "1.40.0"
+  "version": "1.40.1"
 }

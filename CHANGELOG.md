@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.40.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.0...v1.40.1) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** keep HWID spoof OFF by default on startup ([d9c2626](https://github.com/REP-Julian/Morphe-Patches/commit/d9c2626283341b7870c8772fec3926cf91647d7d))
+
 ## [1.40.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.39.3...v1.40.0) (2026-12-14)
 
 ### ✨ New Features
