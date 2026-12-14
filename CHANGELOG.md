@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.49.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.48.0...v1.49.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** add real-time in-game honest safety calculator (HUD + CALC tab) ([9df15cd](https://github.com/REP-Julian/Morphe-Patches/commit/9df15cd953d468987d06d3cbe4c0eb8813853a38))
+
 ## [1.48.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.47.0...v1.48.0) (2026-12-14)
 
 ### ✨ New Features

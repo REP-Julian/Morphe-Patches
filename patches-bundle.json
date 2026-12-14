@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T13:41:29",
-  "description": "## [1.48.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.47.0...v1.48.0) (2026-12-14)\n\n### ✨ New Features\n\n* **growcastle:** add Main AFK and Hell Mode presets + Worker Gold 5X ([be7280e](https://github.com/REP-Julian/Morphe-Patches/commit/be7280e5e3075d14b13220f008f5ec241bfc5810))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.48.0/patches-1.48.0.mpp",
+  "created_at": "2026-12-14T23:22:41",
+  "description": "## [1.49.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.48.0...v1.49.0) (2026-12-14)\n\n### ✨ New Features\n\n* **growcastle:** add real-time in-game honest safety calculator (HUD + CALC tab) ([9df15cd](https://github.com/REP-Julian/Morphe-Patches/commit/9df15cd953d468987d06d3cbe4c0eb8813853a38))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.49.0/patches-1.49.0.mpp",
   "signature_download_url": "",
-  "version": "1.48.0"
+  "version": "1.49.0"
 }
