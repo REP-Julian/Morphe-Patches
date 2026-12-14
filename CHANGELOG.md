@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.42.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.41.2...v1.42.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** replace God Mode/Inf MP/HP with Fast MP & HP Recovery and % risk breakdown ([56c3e7b](https://github.com/REP-Julian/Morphe-Patches/commit/56c3e7be78156c3b8614d56be142dad9e793ae89))
+
 ## [1.41.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.41.1...v1.41.2) (2026-12-14)
 
 ### 🐛 Bug Fixes
