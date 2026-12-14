@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T09:26:21",
-  "description": "## [1.40.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.0...v1.40.1) (2026-12-14)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** keep HWID spoof OFF by default on startup ([d9c2626](https://github.com/REP-Julian/Morphe-Patches/commit/d9c2626283341b7870c8772fec3926cf91647d7d))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.40.1/patches-1.40.1.mpp",
+  "created_at": "2026-12-14T10:05:50",
+  "description": "## [1.40.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.1...v1.40.2) (2026-12-14)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** remove Free Auto Battle toggle ([6ae1ce0](https://github.com/REP-Julian/Morphe-Patches/commit/6ae1ce06d77bfb18c153acfaa4031fbedaaacab7))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.40.2/patches-1.40.2.mpp",
   "signature_download_url": "",
-  "version": "1.40.1"
+  "version": "1.40.2"
 }

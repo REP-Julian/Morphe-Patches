@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.40.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.1...v1.40.2) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** remove Free Auto Battle toggle ([6ae1ce0](https://github.com/REP-Julian/Morphe-Patches/commit/6ae1ce06d77bfb18c153acfaa4031fbedaaacab7))
+
 ## [1.40.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.0...v1.40.1) (2026-12-14)
 
 ### 🐛 Bug Fixes
