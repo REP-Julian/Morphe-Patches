@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.39.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.38.0...v1.39.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** boost Orc chances (50/50/62%) and Dark Crystal 3X gain ([dd3109a](https://github.com/REP-Julian/Morphe-Patches/commit/dd3109a813f50a04b1c3f5aac855d556a7805016))
+
 ## [1.38.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.37.1...v1.38.0) (2026-12-14)
 
 ### ✨ New Features
