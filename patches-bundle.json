@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T03:20:07",
-  "description": "## [1.37.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.36.1...v1.37.0) (2026-12-14)\n\n### ✨ New Features\n\n* **growcastle:** make Crit DMG, Bonus Gold, Crit Gold, Bonus XP stackable ([7348303](https://github.com/REP-Julian/Morphe-Patches/commit/7348303e309c6e1825c1177b1023f0311d416a1c))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.37.0/patches-1.37.0.mpp",
+  "created_at": "2026-12-14T04:05:27",
+  "description": "## [1.37.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.37.0...v1.37.1) (2026-12-14)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** restore RVAs for stackable multipliers and MacroDetector ([6f46da3](https://github.com/REP-Julian/Morphe-Patches/commit/6f46da3c5f289e6a8ab4f8b19eaa4bc0ed71730d))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.37.1/patches-1.37.1.mpp",
   "signature_download_url": "",
-  "version": "1.37.0"
+  "version": "1.37.1"
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.37.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.37.0...v1.37.1) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** restore RVAs for stackable multipliers and MacroDetector ([6f46da3](https://github.com/REP-Julian/Morphe-Patches/commit/6f46da3c5f289e6a8ab4f8b19eaa4bc0ed71730d))
+
 ## [1.37.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.36.1...v1.37.0) (2026-12-14)
 
 ### ✨ New Features
