@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.48.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.47.0...v1.48.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** add Main AFK and Hell Mode presets + Worker Gold 5X ([be7280e](https://github.com/REP-Julian/Morphe-Patches/commit/be7280e5e3075d14b13220f008f5ec241bfc5810))
+
 ## [1.47.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.4...v1.47.0) (2026-12-14)
 
 ### ✨ New Features
