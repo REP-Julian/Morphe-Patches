@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T02:23:19",
-  "description": "## [1.36.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.35.2...v1.36.0) (2026-12-14)\n\n### ✨ New Features\n\n* **growcastle:** add MacroDetector shield to Anti-Ban ([994deeb](https://github.com/REP-Julian/Morphe-Patches/commit/994deeb24a007e6c679711a158e0ca92ae855af2))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.36.0/patches-1.36.0.mpp",
+  "created_at": "2026-12-14T02:43:43",
+  "description": "## [1.36.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.36.0...v1.36.1) (2026-12-14)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** use file offsets for MacroDetector hooks ([ca155bc](https://github.com/REP-Julian/Morphe-Patches/commit/ca155bc98b408a499afe04759de1fb0c75134528))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.36.1/patches-1.36.1.mpp",
   "signature_download_url": "",
-  "version": "1.36.0"
+  "version": "1.36.1"
 }

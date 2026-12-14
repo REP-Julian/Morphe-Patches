@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.36.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.36.0...v1.36.1) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** use file offsets for MacroDetector hooks ([ca155bc](https://github.com/REP-Julian/Morphe-Patches/commit/ca155bc98b408a499afe04759de1fb0c75134528))
+
 ## [1.36.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.35.2...v1.36.0) (2026-12-14)
 
 ### ✨ New Features
