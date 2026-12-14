@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.50.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.49.1...v1.50.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** add Reset Gold 1M action with verified 1.51.11 offset ([569062e](https://github.com/REP-Julian/Morphe-Patches/commit/569062ea7862a88876a4595bacbdf314f728f4ce))
+
 ## [1.49.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.49.0...v1.49.1) (2026-12-14)
 
 ### 📦 Changes
