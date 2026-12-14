@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.46.4](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.3...v1.46.4) (2026-12-14)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** remove non-working Colony Speed 2X toggle ([3936182](https://github.com/REP-Julian/Morphe-Patches/commit/3936182932fbb9efd127a829116c37d5726be723))
+
 ## [1.46.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.46.2...v1.46.3) (2026-12-14)
 
 ### 🐛 Bug Fixes
