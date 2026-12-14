@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.43.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.42.1...v1.43.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** upgrade Anti-Ban & Anti-Cheat to Full Stealth Shield (39 hooks + error.dat wipe) ([ec19684](https://github.com/REP-Julian/Morphe-Patches/commit/ec196842c8aa254e4e56977a83d1d652f82508eb))
+
 ## [1.42.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.42.0...v1.42.1) (2026-12-14)
 
 ### 🐛 Bug Fixes

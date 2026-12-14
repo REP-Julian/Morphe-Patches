@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T11:55:08",
-  "description": "## [1.42.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.42.0...v1.42.1) (2026-12-14)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** calculate Mod Risk Calculator as sum/count average of active gameplay mods ([d982c33](https://github.com/REP-Julian/Morphe-Patches/commit/d982c33e8280a7801bdf11156131293c0ce4ece6))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.42.1/patches-1.42.1.mpp",
+  "created_at": "2026-12-14T12:01:28",
+  "description": "## [1.43.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.42.1...v1.43.0) (2026-12-14)\n\n### ✨ New Features\n\n* **growcastle:** upgrade Anti-Ban & Anti-Cheat to Full Stealth Shield (39 hooks + error.dat wipe) ([ec19684](https://github.com/REP-Julian/Morphe-Patches/commit/ec196842c8aa254e4e56977a83d1d652f82508eb))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.43.0/patches-1.43.0.mpp",
   "signature_download_url": "",
-  "version": "1.42.1"
+  "version": "1.43.0"
 }
