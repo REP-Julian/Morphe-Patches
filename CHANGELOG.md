@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.41.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.2...v1.41.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** add live Mod Risk Calculator badge and breakdown dialog ([d4d7883](https://github.com/REP-Julian/Morphe-Patches/commit/d4d78834a7953260ff4234ac14c3e21f251394c0))
+
 ## [1.40.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.40.1...v1.40.2) (2026-12-14)
 
 ### 🐛 Bug Fixes
