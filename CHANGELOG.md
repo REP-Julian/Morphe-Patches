@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.45.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.44.0...v1.45.0) (2026-12-14)
+
+### ✨ New Features
+
+* **growcastle:** add 10 safe (72-100%) mods across combat, economy, town, utility ([f4481b9](https://github.com/REP-Julian/Morphe-Patches/commit/f4481b9e4c564775fbfaf15825785019615625a1))
+
 ## [1.44.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.43.0...v1.44.0) (2026-12-14)
 
 ### ✨ New Features
