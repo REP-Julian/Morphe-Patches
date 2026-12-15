@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.52.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.52.1...v1.52.2) (2026-12-15)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** fix battle hero/skill freeze (guard 120 FPS init + zero-trampoline crit/autoskill patches) ([7b021c2](https://github.com/REP-Julian/Morphe-Patches/commit/7b021c272b30a066991fa58008bcc8c2dcd99b2b))
+
 ## [1.52.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.52.0...v1.52.1) (2026-12-15)
 
 ### 🐛 Bug Fixes
