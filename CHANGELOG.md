@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.52.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.51.0...v1.52.0) (2026-12-15)
+
+### ✨ New Features
+
+* **growcastle:** harden 1.51.11 mods, fix Action 12 & HighFpsPatch, restore RX pages, API28+ SigSpoof ([8dfb069](https://github.com/REP-Julian/Morphe-Patches/commit/8dfb069650a4688c3813e94109f0cbe1a82107cc))
+
 ## [1.51.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.50.0...v1.51.0) (2026-12-15)
 
 ### ✨ New Features
