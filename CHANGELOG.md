@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.51.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.50.0...v1.51.0) (2026-12-15)
+
+### ✨ New Features
+
+* **xp-hero:** add experimental Skip All Ads patch for v29.0.0 ([e3e881e](https://github.com/REP-Julian/Morphe-Patches/commit/e3e881e41c10df272de1413b877c2255ac00c3af))
+
 ## [1.50.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.49.1...v1.50.0) (2026-12-14)
 
 ### ✨ New Features
