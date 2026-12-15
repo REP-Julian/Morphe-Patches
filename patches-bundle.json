@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-15T07:00:02",
-  "description": "## [1.52.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.51.0...v1.52.0) (2026-12-15)\n\n### ✨ New Features\n\n* **growcastle:** harden 1.51.11 mods, fix Action 12 & HighFpsPatch, restore RX pages, API28+ SigSpoof ([8dfb069](https://github.com/REP-Julian/Morphe-Patches/commit/8dfb069650a4688c3813e94109f0cbe1a82107cc))",
-  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.52.0/patches-1.52.0.mpp",
+  "created_at": "2026-12-15T07:07:10",
+  "description": "## [1.52.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.52.0...v1.52.1) (2026-12-15)\n\n### 🐛 Bug Fixes\n\n* **growcastle:** link libmodmenu.so with -static-libstdc++ to fix libc++_shared.so crash ([72902b6](https://github.com/REP-Julian/Morphe-Patches/commit/72902b6ea8c3c23185579a0ebc14c094b94b8f3a))",
+  "download_url": "https://github.com/REP-Julian/Morphe-Patches/releases/download/v1.52.1/patches-1.52.1.mpp",
   "signature_download_url": "",
-  "version": "1.52.0"
+  "version": "1.52.1"
 }

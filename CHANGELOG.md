@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.52.1](https://github.com/REP-Julian/Morphe-Patches/compare/v1.52.0...v1.52.1) (2026-12-15)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** link libmodmenu.so with -static-libstdc++ to fix libc++_shared.so crash ([72902b6](https://github.com/REP-Julian/Morphe-Patches/commit/72902b6ea8c3c23185579a0ebc14c094b94b8f3a))
+
 ## [1.52.0](https://github.com/REP-Julian/Morphe-Patches/compare/v1.51.0...v1.52.0) (2026-12-15)
 
 ### ✨ New Features
