@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.52.3](https://github.com/REP-Julian/Morphe-Patches/compare/v1.52.2...v1.52.3) (2026-12-15)
+
+### 🐛 Bug Fixes
+
+* **growcastle:** guard il2cpp_domain_get() in 120 FPS flag to fix onCreate startup SIGSEGV ([9c94c0a](https://github.com/REP-Julian/Morphe-Patches/commit/9c94c0ab360173df328124bc3ffbda62e8fb85da))
+
 ## [1.52.2](https://github.com/REP-Julian/Morphe-Patches/compare/v1.52.1...v1.52.2) (2026-12-15)
 
 ### 🐛 Bug Fixes
